@@ -1798,3 +1798,81 @@ _No frontmatter or command drift (20 frontmatter fields, 96 built-in commands st
 | # | Priority | Type | Action | Status |
 |---|----------|------|--------|--------|
 | 1 | LOW | Changed Description | Update `/export [filename]` — docs add "and on v2.1.327 or later refuses one that already exists" to the filename behavior | ✅ COMPLETE (refuses-existing-file detail added to description at #43 in Export tag) |
+
+---
+
+## [2026-11-24 11:05 AM PKT] Claude Code v2.1.331
+
+| # | Priority | Type | Action | Status |
+|---|----------|------|--------|--------|
+| 1 | HIGH | New Command | Add `/ship:review` to Project tag — Alias for `/code-review`; inserted alphabetically after `/security-review` (count 96 → 97) | ✅ COMPLETE (added as #66 in Project tag; downstream rows 66–96 renumbered 67–97; count heading updated 96 → 97) |
+| 2 | MED | Changed Description | Update `/teleport` — official text now "Opens a picker, then loads the conversation"; removes "fetches the branch and conversation" (v2.1.329) | ✅ COMPLETE (updated description at #77 in Remote tag) |
+| 3 | MED | Changed Description | Update `/terminal-setup` — Apple Terminal instruction changed from "enable Option+Enter for newlines and turn off the audible bell instead" to only "turn off the audible bell instead" (v2.1.329 fixed Terminal.app Option-as-Meta side effect) | ✅ COMPLETE (updated description at #23 in Config tag) |
+| 4 | LOW | Changed Argument | `/help` — v2.1.326 changelog adds `/help <command>` for per-command help; official docs table not yet updated | ✋ ON HOLD (recurring from 2026-11-18 — official docs still do not reflect this change) |
+| 5 | LOW | Changed Description | `/install-github-app` — v2.1.327 changelog: now asks for confirmation before it changes a repository; official docs table not yet updated | ✋ ON HOLD (recurring from 2026-11-18 — official docs still do not reflect this change) |
+| 6 | LOW | Changed Description | `/status` — v2.1.327 changelog: now includes a list of broken files; official docs table not yet updated | ✋ ON HOLD (recurring from 2026-11-18 — official docs still do not reflect this change) |
+| 7 | LOW | Changed Description | `/config` — v2.1.327 changelog: now shows a note when other settings override a row; official docs table not yet updated | ✋ ON HOLD (recurring from 2026-11-18 — official docs still do not reflect this change) |
+| 8 | LOW | Changed Description | `/security-review` — v2.1.323 changelog: now asks before Claude runs the review; official docs table not yet updated | ✋ ON HOLD (recurring from 2026-11-13 — official docs still do not reflect this change) |
+| 9 | LOW | Changed Description | `/logout` — v2.1.323 changelog: in a background session now signs out every session on the computer and ends the session; official docs table not yet updated | ✋ ON HOLD (recurring from 2026-11-13 — official docs still do not reflect this change) |
+| 10 | LOW | Changed Description | `/autocompact` — per-model saving feature (v2.1.288 changelog) not yet in official docs table | ✋ ON HOLD (recurring since 2026-10-03 — official docs table still not updated; defer until docs catch up) |
+
+---
+
+## [2026-11-25 11:05 AM PKT] Claude Code v2.1.332
+
+| # | Priority | Type | Action | Status |
+|---|----------|------|--------|--------|
+| 1 | HIGH | Changed Description | Update `model` field — applies only when you invoke the skill with `/name`; auto-invocation keeps the session model; with `context: fork` becomes the forked subagent's model for that invocation (v2.1.330) | ✅ COMPLETE (description updated to reflect v2.1.330 behavioral change per official docs) |
+| 2 | MED | Changed Description | Update `effort` field — applies for the rest of the current turn only; does not override the `CLAUDE_CODE_EFFORT_LEVEL` env var; with `context: fork` sets the forked subagent's effort level for that invocation | ✅ COMPLETE (description updated to match official docs) |
+| 3 | LOW | Changed Description | Update `agent` field — drop "(default: `general-purpose`)" per official docs | ✅ COMPLETE (default note removed) |
+| 4 | LOW | Changed Description | Update `background` field — drop "Requires Claude Code v2.1.218 or later" per official docs | ✅ COMPLETE (version requirement note removed) |
+| 5 | LOW | Changed Description | `/tasks` — v2.1.329 added this session's scheduled tasks, `/loop` wakeups, the goal, and conversation forks to the view; `x` stops one after asking; official docs table not yet updated | ✋ ON HOLD (changelog-only — defer until official docs catch up) |
+| 6 | LOW | Changed Argument | `/help` — v2.1.326 changelog adds `/help <command>` for per-command help; official docs table not yet updated | ✋ ON HOLD (recurring from 2026-11-18 — official docs still do not reflect this change) |
+| 7 | LOW | Changed Description | `/install-github-app` — v2.1.327 changelog: now asks for confirmation before it changes a repository; official docs table not yet updated | ✋ ON HOLD (recurring from 2026-11-18 — official docs still do not reflect this change) |
+| 8 | LOW | Changed Description | `/status` — v2.1.327 changelog: now includes a list of broken files; official docs table not yet updated | ✋ ON HOLD (recurring from 2026-11-18 — official docs still do not reflect this change) |
+| 9 | LOW | Changed Description | `/config` — v2.1.327 changelog: now shows a note when other settings override a row; official docs table not yet updated | ✋ ON HOLD (recurring from 2026-11-18 — official docs still do not reflect this change) |
+| 10 | LOW | Changed Description | `/security-review` — v2.1.323 changelog: now asks before Claude runs the review; official docs table not yet updated | ✋ ON HOLD (recurring from 2026-11-13 — official docs still do not reflect this change) |
+| 11 | LOW | Changed Description | `/logout` — v2.1.323 changelog: in a background session now signs out every session on the computer and ends the session; official docs table not yet updated | ✋ ON HOLD (recurring from 2026-11-13 — official docs still do not reflect this change) |
+| 12 | LOW | Changed Description | `/autocompact` — per-model saving feature (v2.1.288 changelog) not yet in official docs table | ✋ ON HOLD (recurring since 2026-10-03 — official docs table still not updated; defer until docs catch up) |
+
+---
+
+## [2026-11-27 11:04 AM PKT] Claude Code v2.1.332
+
+| # | Priority | Type | Action | Status |
+|---|----------|------|--------|--------|
+| 1 | MED | Changed Description | Update `/config` — shorter text: "adjust preferences" (was "adjust theme, model, output style, and other preferences"); example changed to `/config verbose=true` (removed `/config thinking=false`); "though it can turn one off" removed; "you can set" → "it accepts" | ✅ COMPLETE (description updated at #10 in Config tag) |
+| 2 | MED | Changed Description | Update `/permissions` — add "In the desktop app, edit your settings files instead." before alias | ✅ COMPLETE (description updated at #15 in Config tag) |
+| 3 | MED | Changed Description | Update `/privacy-settings` — add "or get a link to them on claude.ai" to description | ✅ COMPLETE (description updated at #17 in Config tag) |
+| 4 | MED | Changed Description | Update `/model` — replace "Once you confirm the switch, Claude Code applies the change without waiting for the current response to finish." with "See when the new model starts."; simplify `-p` wording | ✅ COMPLETE (description updated at #58 in Model tag) |
+| 5 | MED | Changed Description | Update `/background` — add "While a `/ship` or `/steward` watch is on, see Messages during a watch." before alias | ✅ COMPLETE (description updated at #80 in Session tag) |
+| 6 | LOW | Changelog Note | `/help <command>` added in v2.1.326 — official docs table still reads "Show help and available commands" with no mention of the argument | ✋ ON HOLD (official docs table not yet updated; defer until docs catch up) |
+
+---
+
+## [2026-11-28 11:04 AM PKT] Claude Code v2.1.332
+
+| # | Priority | Type | Action | Status |
+|---|----------|------|--------|--------|
+| 1 | LOW | Changed Argument | `/help` — v2.1.326 changelog adds `/help <command>` for per-command help; official docs table not yet updated | ✋ ON HOLD (recurring from 2026-11-18 — official docs still do not reflect this change) |
+
+_No frontmatter or command drift (20 frontmatter fields, 97 built-in commands still in sync). Version badge date bumped 2026-11-27 → 2026-11-28._
+
+---
+
+## [2026-11-29 11:03 AM PKT] Claude Code v2.1.332
+
+| # | Priority | Type | Action | Status |
+|---|----------|------|--------|--------|
+| 1 | LOW | Changed Argument | `/help` — v2.1.326 changelog adds `/help <command>` for per-command help; official docs table not yet updated | ✋ ON HOLD (recurring from 2026-11-18 — official docs still do not reflect this change) |
+
+_No frontmatter or command drift (20 frontmatter fields, 97 built-in commands still in sync). Version badge date bumped 2026-11-28 → 2026-11-29._
+
+---
+
+## [2026-11-30 11:05 AM PKT] Claude Code v2.1.332
+
+| # | Priority | Type | Action | Status |
+|---|----------|------|--------|--------|
+| 1 | HIGH | New Command | Add `/plugin-authoring` to Extensions tag — Load the reference Claude works from to write a mod; skill from a built-in plugin, can be turned off in `/plugin`; requires v2.1.287+ (count 97 → 98) | ✅ COMPLETE (added as #50 in Extensions tag; downstream rows 50–97 renumbered 51–98; count heading updated 97 → 98) |
+| 2 | LOW | Changed Argument | `/help` — v2.1.326 changelog adds `/help <command>` for per-command help; official docs table not yet updated | ✋ ON HOLD (recurring from 2026-11-18 — official docs still do not reflect this change) |
