@@ -1,0 +1,10 @@
+{
+  "name": "slnecne-luce-prototype",
+  "private": true,
+  "scripts": {
+    "test": "node test.cjs"
+  },
+  "devDependencies": {
+    "playwright": "1.57.0"
+  }
+}
