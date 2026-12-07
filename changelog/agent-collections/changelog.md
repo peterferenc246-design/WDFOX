@@ -10,6 +10,30 @@ Tracks updates to the AGENT COLLECTIONS table in `README.md`.
 
 ---
 
+## [2026-12-07 08:42 AM PKT] Agent Collections Update
+
+| # | Priority | Type | Action | Status |
+|---|----------|------|--------|--------|
+| 1 | LOW | Star | msitarzewski/agency-agents ★ unchanged (173,400 exact; rounds to 173k; no k-boundary crossed) | INVALID (no k-boundary crossed; RECURRING) |
+| 2 | LOW | Count | msitarzewski/agency-agents agents 283 = 283 (dir-traversal floor: engineering/66+specialized/59+marketing/37+game-development/21+gis/13+security/12+design/10+testing/9+sales/9+paid-media/7+project-management/7+product/6+support/6+academic/6+spatial-computing/6+finance/5+healthcare/3+research/1=283; README self-reports "230+"; conf 0.62 below 0.88 threshold; RECURRING oscillation; actual may be 283–320+ due to listing truncation) | INVALID (RECURRING oscillation; conf 0.62 below 0.88 threshold; within oscillation band; no change) |
+| 3 | LOW | Star | VoltAgent/awesome-claude-code-subagents ★ unchanged (27,000 exact; rounds to 27k; no k-boundary crossed; repo quiet since Nov 2) | INVALID (no k-boundary crossed; RECURRING) |
+| 4 | LOW | Count | VoltAgent/awesome-claude-code-subagents agents 170 → 166 (dir-traversal: 01:13+02:30+03:16+04:19+05:13+06:16+07:17+08:19+09:12+10:11=166 local .md files; Dec 6 COMPLETE established 170 = 166 local + 4 external links in meta-orchestration via README-listing methodology; conf 0.85 below 0.88 threshold; RECURRING oscillation between file-count and README-listing methodologies; repo quiet since Nov 2 — no new agents) | INVALID (RECURRING oscillation; conf 0.85 below 0.88 threshold; Dec 6 COMPLETE at 170 via README-listing stands; file-count methodology gives 166 = 170 − 4 external meta-orchestration entries; no confirmed net removals; no change) |
+| 5 | LOW | Sort | Verify sort order (173k > 27k — stars descending) | COMPLETE (order preserved; RECURRING) |
+
+---
+
+## [2026-12-06 08:42 AM PKT] Agent Collections Update
+
+| # | Priority | Type | Action | Status |
+|---|----------|------|--------|--------|
+| 1 | HIGH | Star | Update msitarzewski/agency-agents ★ from 168k to 173k | COMPLETE (web-scraped 173.3k; ~173,300 > 172,500 threshold → rounds to 173k; crosses 169k,170k,171k,172k,173k boundaries; conf 0.90; RECURRING — milestone crossing) |
+| 2 | LOW | Count | msitarzewski/agency-agents agents 283 → ~286 (dir-traversal: engineering/66+specialized/59+marketing/37+game-development/21+gis/13+security/12+design/10+testing/9+sales/9+paid-media/7+project-management/7+product/6+support/6+academic/6+spatial-computing/6+finance/5+healthcare/3+research/1+strategy/coordination/2=~286; conf 0.60 below 0.88 threshold; RECURRING oscillation; strategy/playbooks and runbooks not fully explored; no change) | INVALID (RECURRING oscillation; conf 0.60 below 0.88 threshold; within oscillation band; no change) |
+| 3 | LOW | Star | VoltAgent/awesome-claude-code-subagents ★ unchanged (27k; last commit Nov 2; no k-boundary crossed) | INVALID (no k-boundary crossed; RECURRING) |
+| 4 | LOW | Count | VoltAgent/awesome-claude-code-subagents agents 170 = 170 (README listing: 170 entries in 10 categories; 166 local .md + 4 external links in meta-orchestration; conf 0.85; exact match; last commit Nov 2; no new agents in last 30 days) | INVALID (exact match; conf 0.85; RECURRING) |
+| 5 | LOW | Sort | Verify sort order (173k > 27k — stars descending) | COMPLETE (order preserved; RECURRING) |
+
+---
+
 ## [2026-11-11 08:36 AM PKT] Agent Collections Update
 
 | # | Priority | Type | Action | Status |
