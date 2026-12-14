@@ -5739,3 +5739,252 @@
 | 26 | LOW | Workflow | All workflow changes deferred — spec-kit constitution chain, ECC ecc-plan chain, superpowers drops receiving-code-review, mattpocock drops grill-with-docs, GSD gsd-discuss-phase rename, gstack drops land-and-deploy/retro, BMAD bmad-setup chain (v7.2.1 today), CE drops ce-commit, humanlayer rpi-research chain, omc team-plan | ON HOLD (RECURRING — workflow oscillation across all repos; keep existing pipelines) |
 | 27 | LOW | Sort | Sort order 341k>334k>318k>154k>143k>99.7k(OOS)>76.6k>64.1k>56k>41.2k>26.4k>13.0k — relative positions unchanged | COMPLETE (no re-sort needed) |
 | 28 | INFO | Infra | shields.io blocked (empty responses — RECURRING for 8th consecutive run); WebFetch HTML used for all 11 star verifications | ON HOLD (RECURRING — WebFetch/HTML method confirmed authoritative) |
+
+---
+
+## [2026-12-08 09:13 AM PKT] Development Workflows Update
+
+| # | Priority | Type | Action | Status |
+|---|----------|------|--------|--------|
+| 1 | HIGH | Star | Update mattpocock/skills ★ 341k → 342k (WebFetch HTML: 342.2k; Agent 1: 342,200; stars-confirmed) | COMPLETE (RECURRING — updated README table) |
+| 2 | HIGH | Star | Update obra/superpowers ★ 334k → 335k (WebFetch HTML: 334.5k; Agent 1: 334,500; stars-confirmed) | COMPLETE (RECURRING — updated README table) |
+| 3 | HIGH | Star | Update affaan-m/ECC ★ 318k → 319k (WebFetch HTML: 318.7k; Agent 1: 318,700; stars-confirmed) | COMPLETE (RECURRING — updated README table) |
+| 4 | MED | Star | Update Yeachan-Heo/omc ★ 41.2k → 41.3k (WebFetch HTML: 41.3k; Agent 2: 41,300; stars-confirmed) | COMPLETE (NEW — updated README table) |
+| 5 | LOW | Star | github/spec-kit 154k — no change (WebFetch: 154.4k; Agent 1: 154,400; rounds to 154k) | COMPLETE (RECURRING — no action) |
+| 6 | LOW | Star | garrytan/gstack 143k — keep (WebFetch: 142.8k; stars-don't-fall from 143k) | INVALID (RECURRING — stars-don't-fall; keep 143k) |
+| 7 | LOW | Star | Fission-AI/OpenSpec 76.6k — no change (WebFetch: 76.6k; Agent 2: 76,600) | COMPLETE (RECURRING — no action) |
+| 8 | LOW | Star | gsd-build/GSD 64.1k — no change (WebFetch: 64.1k; Agent 2: 64,100; archived) | COMPLETE (RECURRING — no action) |
+| 9 | LOW | Star | bmad-code-org/BMAD 56k — no change (WebFetch: 56.3k; rounds to 56k) | COMPLETE (RECURRING — no action) |
+| 10 | LOW | Star | EveryInc/CE 26.4k — no change (WebFetch: 26.4k; Agent 2: 26,400) | COMPLETE (RECURRING — no action) |
+| 11 | LOW | Star | humanlayer/humanlayer 13.0k — no change (WebFetch: 13.0k; Agent 2: 13,000) | COMPLETE (RECURRING — no action) |
+| 12 | LOW | Count | github/spec-kit commands 9 — confirmed unchanged (Agent 1: 9 in templates/commands/) | COMPLETE (RECURRING — no action) |
+| 13 | LOW | Count | affaan-m/ECC agents 72 (Agent 1: 72 by explicit name enumeration; vs current 75; counts-don't-fall) | INVALID (RECURRING — counts-don't-fall; keep 75a) |
+| 14 | LOW | Count | affaan-m/ECC commands 99, skills 328 — confirmed unchanged (Agent 1: direct enumeration) | COMPLETE (RECURRING — no action) |
+| 15 | LOW | Count | obra/superpowers skills 15 — confirmed unchanged (Agent 1: 15 subdirectories) | COMPLETE (RECURRING — no action) |
+| 16 | LOW | Count | mattpocock/skills skills 40 — confirmed unchanged (Agent 1: 31 active + 9 in-progress = 40) | COMPLETE (RECURRING — no action) |
+| 17 | LOW | Count | Fission-AI/OpenSpec skills 17 — confirmed unchanged (Agent 2: 13 in skills/ + 4 in .agents/skills/ = 17) | COMPLETE (RECURRING — no action) |
+| 18 | LOW | Count | humanlayer/humanlayer skills 29 — confirmed unchanged (Agent 2: 29 in .claude/skills/) | COMPLETE (RECURRING — no action) |
+| 19 | LOW | Count | gsd-build/GSD agents 33, skills 0 — confirmed unchanged (Agent 2: direct enumeration; archived) | COMPLETE (RECURRING — no action) |
+| 20 | LOW | Count | gsd-build/GSD commands 67 (Agent 2: 67 visible; vs current 85; archived; counts-don't-fall) | INVALID (RECURRING — counts-don't-fall; archived; keep 85c) |
+| 21 | LOW | Count | garrytan/gstack skills 62–66 range (Agent 2: README 62, docs page 63, all-skills table 66; vs current 65; uncertain) | ON HOLD (RECURRING — cannot pin exact count without git-tree; keep 65s) |
+| 22 | LOW | Count | bmad-code-org/BMAD agents 11 — confirmed (Agent 2: README explicitly names 11; matches current table) | COMPLETE (RECURRING — no action) |
+| 23 | LOW | Count | bmad-code-org/BMAD skills ~31 (Agent 2: 31 counted across subdirs; vs current 32; counts-don't-fall) | INVALID (RECURRING — counts-don't-fall; truncated listing; keep 32s) |
+| 24 | LOW | Count | EveryInc/CE agents 0, commands 1, skills 39 — confirmed unchanged (Agent 2: direct enumeration) | COMPLETE (RECURRING — no action) |
+| 25 | LOW | Count | Yeachan-Heo/omc agents 19, skills 85, commands 21 — confirmed unchanged (Agent 2: direct enumeration) | COMPLETE (RECURRING — no action) |
+| 26 | LOW | Workflow | All workflow changes deferred — spec-kit constitution chain, ECC all-top cycle, superpowers executing-plans rename, mattpocock drops grill-with-docs, OpenSpec lifecycle steps, GSD archived, gstack confirmed 7-step, BMAD confirmed 6-step, CE 7-step with ce-commit, humanlayer confirmed 6-step, omc confirmed 9-step | ON HOLD (RECURRING — workflow oscillation across all repos; keep existing pipelines) |
+| 27 | LOW | Sort | Sort order 342k>335k>319k>154k>143k>99.7k(OOS)>76.6k>64.1k>56k>41.3k>26.4k>13.0k — relative positions unchanged | COMPLETE (no re-sort needed) |
+| 28 | INFO | Infra | shields.io blocked (empty responses — RECURRING for 9th consecutive run); WebFetch HTML used for all 11 star verifications | ON HOLD (RECURRING — WebFetch/HTML method confirmed authoritative) |
+
+---
+
+## [2026-12-09 09:13 AM PKT] Development Workflows Update
+
+| # | Priority | Type | Action | Status |
+|---|----------|------|--------|--------|
+| 1 | HIGH | Star | Update mattpocock/skills ★ 342k → 343k (WebFetch HTML: 343.0k; Agent 1: 343,000; stars-confirmed) | COMPLETE (RECURRING — updated README table) |
+| 2 | HIGH | Star | Update affaan-m/ECC ★ 319k → 320k (WebFetch HTML: 319.6k; Agent 1: 319,600; stars-confirmed) | COMPLETE (RECURRING — updated README table) |
+| 3 | HIGH | Star | Update github/spec-kit ★ 154k → 155k (WebFetch HTML: 154.6k; Agent 1: 154,600; stars-confirmed) | COMPLETE (NEW — first time spec-kit crosses 155k) |
+| 4 | MED | Star | Update Fission-AI/OpenSpec ★ 76.6k → 76.7k (WebFetch HTML: 76.7k; Agent 2: 76,700; stars-confirmed) | COMPLETE (RECURRING — updated README table) |
+| 5 | MED | Count | Update garrytan/gstack skills 65 → 66 (Agent 2: 66 from authoritative packs/skill-packs.json; full pack breakdown confirmed; confidence 0.92) | COMPLETE (RECURRING — updated README table) |
+| 6 | MED | Count | Update EveryInc/CE skills 39 → 40 (Agent 2: 39 root skills/ + 1 in .agents/skills/ ce-skill-work = 40; confidence 0.82) | COMPLETE (NEW — updated README table) |
+| 7 | LOW | Star | obra/superpowers 335k — no change (WebFetch: 335.1k; Agent 1: 335,100; rounds to 335k) | COMPLETE (RECURRING — no action) |
+| 8 | LOW | Star | garrytan/gstack 143k — keep (WebFetch: 143.0k; rounds to 143k; stars-don't-fall from 143k) | COMPLETE (RECURRING — rounds correctly; no action) |
+| 9 | LOW | Star | gsd-build/GSD 64.1k — no change (WebFetch: 64.1k; Agent 2: 64,100; archived) | COMPLETE (RECURRING — no action) |
+| 10 | LOW | Star | bmad-code-org/BMAD 56k — no change (WebFetch: 56.4k; rounds to 56k) | COMPLETE (RECURRING — no action) |
+| 11 | LOW | Star | Yeachan-Heo/omc 41.3k — no change (WebFetch: 41.3k; Agent 2: 41,300) | COMPLETE (RECURRING — no action) |
+| 12 | LOW | Star | EveryInc/CE 26.4k — no change (WebFetch: 26.4k; Agent 2: 26,400) | COMPLETE (RECURRING — no action) |
+| 13 | LOW | Star | humanlayer/humanlayer 13.0k — no change (WebFetch: 13.0k; Agent 2: 13,000) | COMPLETE (RECURRING — no action) |
+| 14 | LOW | Count | github/spec-kit commands 9 — confirmed unchanged (Agent 1: 9 in templates/commands/) | COMPLETE (RECURRING — no action) |
+| 15 | LOW | Count | affaan-m/ECC agents 72 (Agent 1: 72 by explicit name enumeration; vs current 75; counts-don't-fall) | INVALID (RECURRING — counts-don't-fall; keep 75a) |
+| 16 | LOW | Count | affaan-m/ECC commands 99, skills 328 — confirmed unchanged (Agent 1: direct enumeration) | COMPLETE (RECURRING — no action) |
+| 17 | LOW | Count | obra/superpowers skills 15 — confirmed unchanged (Agent 1: 15 subdirectories in skills/) | COMPLETE (RECURRING — no action) |
+| 18 | LOW | Count | mattpocock/skills skills 40 — confirmed (Agent 1: 31 active across 3 dirs + 9 in-progress = 40; matches current) | COMPLETE (RECURRING — no action) |
+| 19 | LOW | Count | Fission-AI/OpenSpec skills 16 (Agent 2: 12 in skills/ + 4 in .agents/skills/; vs current 17; counts-don't-fall) | INVALID (RECURRING — counts-don't-fall; keep 17s) |
+| 20 | LOW | Count | humanlayer/humanlayer skills 29 — confirmed unchanged (Agent 2: 29 in .claude/skills/) | COMPLETE (RECURRING — no action) |
+| 21 | LOW | Count | gsd-build/GSD agents 33, commands 67 (Agent 2: 67 visible; vs current 85; archived; counts-don't-fall) | INVALID (RECURRING — counts-don't-fall; archived; keep 85c) |
+| 22 | LOW | Count | bmad-code-org/BMAD agents 6 (Agent 2: 6 bmad-agent-* skills; vs current 11; counts-don't-fall) | INVALID (RECURRING — counts-don't-fall; keep 11a) |
+| 23 | LOW | Count | bmad-code-org/BMAD skills 31 (Agent 2: 31 total across modules; vs current 32; counts-don't-fall) | INVALID (RECURRING — counts-don't-fall; keep 32s) |
+| 24 | LOW | Count | Yeachan-Heo/omc agents 19, skills 85, commands 21 — confirmed unchanged (Agent 2: direct enumeration) | COMPLETE (RECURRING — no action) |
+| 25 | LOW | Workflow | All workflow changes deferred — spec-kit constitution chain, ECC ecc:plan chain, superpowers drops receiving-code-review, mattpocock setup-first chain, GSD 7-step/no-new-milestone, OpenSpec 4-step (drops verify-change), gstack 7-step, BMAD 6-step clarify chain, CE 4-step (drops simplify/commit), humanlayer research/plan chain, omc deep-interview chain | ON HOLD (RECURRING — workflow oscillation across all repos; keep existing pipelines) |
+| 26 | LOW | Sort | Sort order 343k>335k>320k>155k>143k>99.7k(OOS)>76.7k>64.1k>56k>41.3k>26.4k>13.0k — relative positions unchanged | COMPLETE (no re-sort needed) |
+| 27 | INFO | Infra | shields.io blocked (empty responses — RECURRING for 10th consecutive run); WebFetch HTML used for all 11 star verifications | ON HOLD (RECURRING — WebFetch/HTML method confirmed authoritative) |
+
+---
+
+## [2026-12-10 09:15 AM PKT] Development Workflows Update
+
+| # | Priority | Type | Action | Status |
+|---|----------|------|--------|--------|
+| 1 | HIGH | Star | Update mattpocock/skills ★ 343k → 344k (WebFetch HTML: 343.8k; Agent 1: 343,800; stars-confirmed) | COMPLETE (RECURRING — updated README table) |
+| 2 | HIGH | Star | Update obra/superpowers ★ 335k → 336k (WebFetch HTML: 335.6k; Agent 1: 335,600; stars-confirmed) | COMPLETE (RECURRING — updated README table) |
+| 3 | MED | Star | Update Fission-AI/OpenSpec ★ 76.7k → 76.8k (WebFetch HTML: 76.8k; Agent 2: 76,800; stars-confirmed) | COMPLETE (RECURRING — updated README table) |
+| 4 | LOW | Star | affaan-m/ECC 320k — no change (WebFetch: 320.3k; Agent 1: 320,300; rounds to 320k) | COMPLETE (RECURRING — no action) |
+| 5 | LOW | Star | github/spec-kit 155k — no change (WebFetch: 154.9k; Agent 1: 154,900; rounds to 155k) | COMPLETE (RECURRING — no action) |
+| 6 | LOW | Star | garrytan/gstack 143k — keep (WebFetch: 143.2k; rounds to 143k; stars-don't-fall from 143k) | COMPLETE (RECURRING — rounds correctly; no action) |
+| 7 | LOW | Star | gsd-build/GSD 64.1k — no change (WebFetch: 64.1k; Agent 2: 64,100; archived) | COMPLETE (RECURRING — no action) |
+| 8 | LOW | Star | bmad-code-org/BMAD 56k — no change (WebFetch: 56.4k; Agent 2: 56,400; rounds to 56k) | COMPLETE (RECURRING — no action) |
+| 9 | LOW | Star | Yeachan-Heo/omc 41.3k — no change (WebFetch: 41.3k; Agent 2: 41,300) | COMPLETE (RECURRING — no action) |
+| 10 | LOW | Star | EveryInc/CE 26.4k — no change (WebFetch: 26.4k; Agent 2: 26,400) | COMPLETE (RECURRING — no action) |
+| 11 | LOW | Star | humanlayer/humanlayer 13.0k — no change (WebFetch: 13.0k; Agent 2: 13,000) | COMPLETE (RECURRING — no action) |
+| 12 | LOW | Count | github/spec-kit commands 9 — confirmed unchanged (Agent 1: 9 in templates/commands/) | COMPLETE (RECURRING — no action) |
+| 13 | LOW | Count | affaan-m/ECC agents 72 (Agent 1: 72 by enumeration; vs current 75; counts-don't-fall) | INVALID (RECURRING — counts-don't-fall; keep 75a) |
+| 14 | LOW | Count | affaan-m/ECC commands 99, skills 328 — confirmed unchanged (Agent 1: direct enumeration) | COMPLETE (RECURRING — no action) |
+| 15 | LOW | Count | obra/superpowers skills 15 — confirmed unchanged (Agent 1: 15 subdirectories in skills/) | COMPLETE (RECURRING — no action) |
+| 16 | LOW | Count | mattpocock/skills skills 40 — confirmed (Agent 1: 20 eng + 7 prod + 4 misc + 9 in-progress = 40; matches current) | COMPLETE (RECURRING — no action) |
+| 17 | LOW | Count | Fission-AI/OpenSpec skills 13 (Agent 2: 13 in skills/; vs current 17; counts-don't-fall; .agents/skills/ count not included) | INVALID (RECURRING — counts-don't-fall; keep 17s) |
+| 18 | LOW | Count | humanlayer/humanlayer skills 29 — confirmed unchanged (Agent 2: 29 in .claude/skills/) | COMPLETE (RECURRING — no action) |
+| 19 | LOW | Count | gsd-build/GSD agents 33, skills 0 — confirmed unchanged (Agent 2: direct enumeration; archived) | COMPLETE (RECURRING — no action) |
+| 20 | LOW | Count | gsd-build/GSD commands 67 (Agent 2: 67 visible; vs current 85; archived; counts-don't-fall) | INVALID (RECURRING — counts-don't-fall; archived; keep 85c) |
+| 21 | LOW | Count | garrytan/gstack skills 65 (Agent 2: README states "65 shipped top-level skills"; vs current 66; counts-don't-fall; confidence 0.80) | INVALID (RECURRING — counts-don't-fall; README count lower than packs/skill-packs.json authoritative 66; keep 66s) |
+| 22 | LOW | Count | bmad-code-org/BMAD agents 11 — confirmed (Agent 2: 11 named agent-persona skills matching README's 11; matches current table) | COMPLETE (RECURRING — no action) |
+| 23 | LOW | Count | bmad-code-org/BMAD skills 31 (Agent 2: 31 counted across subdirs; vs current 32; counts-don't-fall) | INVALID (RECURRING — counts-don't-fall; truncated listing; keep 32s) |
+| 24 | LOW | Count | EveryInc/CE agents 0, commands 1, skills 39 (Agent 2: 39 matches README "39 skills"; vs current 40; counts-don't-fall) | INVALID (RECURRING — counts-don't-fall; keep 40s; .agents/skills/ce-skill-work counts as skill 40) |
+| 25 | LOW | Count | Yeachan-Heo/omc agents 19, skills 85 — confirmed unchanged (Agent 2: direct enumeration) | COMPLETE (RECURRING — no action) |
+| 26 | LOW | Count | Yeachan-Heo/omc commands 0 (Agent 2: 0; vs current 21; counts-don't-fall; skills serve as slash commands) | INVALID (RECURRING — counts-don't-fall; keep 21c) |
+| 27 | LOW | Workflow | All workflow changes deferred — spec-kit constitution chain, ECC ecc-plan chain, superpowers drops receiving-code-review, mattpocock drops grill-with-docs, OpenSpec v2.3.0 router changes, GSD archived, gstack drops land-and-deploy/retro, BMAD clarify chain, CE 4-step, humanlayer grind-research keep, omc team-plan chain | ON HOLD (RECURRING — workflow oscillation across all repos; keep existing pipelines) |
+| 28 | LOW | Sort | Sort order 344k>336k>320k>155k>143k>99.7k(OOS)>76.8k>64.1k>56k>41.3k>26.4k>13.0k — relative positions unchanged | COMPLETE (no re-sort needed) |
+| 29 | INFO | Infra | shields.io blocked (empty responses — RECURRING for 11th consecutive run); gh api returns 403 for all out-of-scope repos; WebFetch HTML used for all 11 star verifications | ON HOLD (RECURRING — WebFetch/HTML method confirmed authoritative) |
+
+---
+
+## [2026-12-11 09:15 AM PKT] Development Workflows Update
+
+| # | Priority | Type | Action | Status |
+|---|----------|------|--------|--------|
+| 1 | HIGH | Star | Update mattpocock/skills ★ 344k → 345k (WebFetch HTML: 344.5k; button shows 345k; Agent 1: 344,500; stars-confirmed) | COMPLETE (RECURRING — updated README table) |
+| 2 | HIGH | Star | Update affaan-m/ECC ★ 320k → 321k (WebFetch HTML: 320.9k; Agent 1: 320,900; stars-confirmed) | COMPLETE (RECURRING — updated README table) |
+| 3 | MED | Star | Update Fission-AI/OpenSpec ★ 76.8k → 76.9k (WebFetch HTML: 76.9k; Agent 2: 76,900; stars-confirmed) | COMPLETE (RECURRING — updated README table) |
+| 4 | MED | Star | Update bmad-code-org/BMAD ★ 56k → 56.5k (WebFetch HTML: 56.5k; Agent 2: 56,500; stars-confirmed) | COMPLETE (RECURRING — updated README table) |
+| 5 | LOW | Star | obra/superpowers 336k — no change (WebFetch: 336.1k; Agent 1: 336,100; rounds to 336k) | COMPLETE (RECURRING — no action) |
+| 6 | LOW | Star | github/spec-kit 155k — no change (WebFetch: 155.0k; Agent 1: 155,000; rounds to 155k) | COMPLETE (RECURRING — no action) |
+| 7 | LOW | Star | garrytan/gstack 143k — keep (WebFetch: 143.4k; Agent 2: 143,400; rounds to 143k) | COMPLETE (RECURRING — rounds correctly; no action) |
+| 8 | LOW | Star | gsd-build/GSD 64.1k — no change (WebFetch: 64.1k; Agent 2: 64,100; archived) | COMPLETE (RECURRING — no action) |
+| 9 | LOW | Star | Yeachan-Heo/omc 41.3k — no change (WebFetch: 41.3k; Agent 2: 41,300) | COMPLETE (RECURRING — no action) |
+| 10 | LOW | Star | EveryInc/CE 26.4k — no change (WebFetch: 26.4k; Agent 2: 26,400) | COMPLETE (RECURRING — no action) |
+| 11 | LOW | Star | humanlayer/humanlayer 13.0k — no change (WebFetch: 13.0k; Agent 2: 13,000) | COMPLETE (RECURRING — no action) |
+| 12 | LOW | Count | github/spec-kit commands 9 — confirmed unchanged (Agent 1: 9 in templates/commands/) | COMPLETE (RECURRING — no action) |
+| 13 | LOW | Count | affaan-m/ECC agents 72 (Agent 1: 72 by enumeration; vs current 75; counts-don't-fall) | INVALID (RECURRING — counts-don't-fall; keep 75a) |
+| 14 | LOW | Count | affaan-m/ECC commands 99, skills 328 — confirmed unchanged (Agent 1: direct enumeration) | COMPLETE (RECURRING — no action) |
+| 15 | LOW | Count | obra/superpowers skills 15 — confirmed unchanged (Agent 1: 15 subdirectories in skills/) | COMPLETE (RECURRING — no action) |
+| 16 | LOW | Count | mattpocock/skills skills 40 — confirmed (Agent 1: 31 active + 9 in-progress = 40; matches current) | COMPLETE (RECURRING — no action) |
+| 17 | LOW | Count | Fission-AI/OpenSpec skills 17 — confirmed (Agent 2: 13 root + 4 .agents/skills/ = 17; matches current) | COMPLETE (RECURRING — no action) |
+| 18 | LOW | Count | humanlayer/humanlayer skills 29 — confirmed unchanged (Agent 2: 29 in .claude/skills/) | COMPLETE (RECURRING — no action) |
+| 19 | LOW | Count | gsd-build/GSD agents 33, skills 0 — confirmed unchanged (Agent 2: direct enumeration; archived) | COMPLETE (RECURRING — no action) |
+| 20 | LOW | Count | gsd-build/GSD commands 67 (Agent 2: 67 visible; vs current 85; archived; counts-don't-fall) | INVALID (RECURRING — counts-don't-fall; archived; keep 85c) |
+| 21 | LOW | Count | garrytan/gstack skills 66 — confirmed unchanged (Agent 2: docs/skills.md total 66; matches current) | COMPLETE (RECURRING — no action) |
+| 22 | LOW | Count | bmad-code-org/BMAD agents 10 (Agent 2: 10 agent-persona skills; vs current 11; counts-don't-fall) | INVALID (RECURRING — counts-don't-fall; keep 11a) |
+| 23 | LOW | Count | bmad-code-org/BMAD skills 31 (Agent 2: 31 counted; vs current 32; counts-don't-fall; truncated listing) | INVALID (RECURRING — counts-don't-fall; keep 32s) |
+| 24 | LOW | Count | EveryInc/CE agents 0, commands 1 — confirmed unchanged (Agent 2: direct) | COMPLETE (RECURRING — no action) |
+| 25 | LOW | Count | EveryInc/CE skills 39 (Agent 2: 39 enumerated; vs current 40; counts-don't-fall) | INVALID (RECURRING — counts-don't-fall; keep 40s; .agents/skills/ce-skill-work counts as 40th) |
+| 26 | LOW | Count | Yeachan-Heo/omc agents 19, skills 85, commands 21 — confirmed unchanged (Agent 2: direct enumeration) | COMPLETE (RECURRING — no action) |
+| 27 | LOW | Workflow | All workflow changes deferred — spec-kit constitution chain, ECC ecc:plan chain, superpowers drops receiving-code-review, mattpocock setup-first chain, GSD simplified/archived pipeline, OpenSpec adds review-plan, gstack CEO/eng review steps, BMAD clarify/plan/design/slice chain, CE commit-push-pr name, humanlayer fetch-ticket chain, omc deep-interview/team-plan chain | ON HOLD (RECURRING — workflow oscillation across all repos; keep existing pipelines) |
+| 28 | LOW | Sort | Sort order 345k>336k>321k>155k>143k>99.7k(OOS)>76.9k>64.1k>56.5k>41.3k>26.4k>13.0k — relative positions unchanged | COMPLETE (no re-sort needed) |
+| 29 | INFO | Infra | shields.io blocked (empty responses — RECURRING for 11th consecutive run); WebFetch HTML used for all 11 star verifications | ON HOLD (RECURRING — WebFetch/HTML method confirmed authoritative) |
+
+---
+
+## [2026-12-12 09:13 AM PKT] Development Workflows Update
+
+| # | Priority | Type | Action | Status |
+|---|----------|------|--------|--------|
+| 1 | HIGH | Star | Update obra/superpowers ★ 336k → 337k (WebFetch HTML: 336,500; star button 337k; stars-confirmed) | COMPLETE (RECURRING — updated README table) |
+| 2 | HIGH | Star | Update garrytan/gstack ★ 143k → 144k (WebFetch HTML: 143,700; star button 144k; stars-confirmed) | COMPLETE (RECURRING — updated README table) |
+| 3 | MED | Star | Update bmad-code-org/BMAD ★ 56.5k → 56.6k (WebFetch HTML: 56,600; stars-confirmed) | COMPLETE (RECURRING — updated README table) |
+| 4 | LOW | Star | mattpocock/skills 345k — no change (WebFetch: 345.1k; Agent 1: 345,100; rounds to 345k) | COMPLETE (RECURRING — no action) |
+| 5 | LOW | Star | affaan-m/ECC 321k — no change (WebFetch: 321.4k; Agent 1: 321,400; rounds to 321k) | COMPLETE (RECURRING — no action) |
+| 6 | LOW | Star | github/spec-kit 155k — no change (WebFetch: 155.2k; Agent 1: 155,200; rounds to 155k) | COMPLETE (RECURRING — no action) |
+| 7 | LOW | Star | Fission-AI/OpenSpec 76.9k — no change (WebFetch: 76.9k; Agent 2: 76,900) | COMPLETE (RECURRING — no action) |
+| 8 | LOW | Star | gsd-build/GSD 64.1k — no change (WebFetch: 64.1k; Agent 2: 64,100; archived) | COMPLETE (RECURRING — no action) |
+| 9 | LOW | Star | Yeachan-Heo/omc 41.3k — no change (WebFetch: 41.3k; Agent 2: 41,300) | COMPLETE (RECURRING — no action) |
+| 10 | LOW | Star | EveryInc/CE 26.4k — no change (WebFetch: 26.4k; Agent 2: 26,400) | COMPLETE (RECURRING — no action) |
+| 11 | LOW | Star | humanlayer/humanlayer 13.0k — no change (WebFetch: 13.0k; Agent 2: 13,000) | COMPLETE (RECURRING — no action) |
+| 12 | LOW | Count | affaan-m/ECC agents 72 (Agent 1: 72 by enumeration; vs current 75; counts-don't-fall) | INVALID (RECURRING — counts-don't-fall; keep 75a) |
+| 13 | LOW | Count | github/spec-kit commands 9 — confirmed unchanged (Agent 1: 9 in templates/commands/) | COMPLETE (RECURRING — no action) |
+| 14 | LOW | Count | affaan-m/ECC commands 99, skills 328 — confirmed unchanged (Agent 1: direct enumeration) | COMPLETE (RECURRING — no action) |
+| 15 | LOW | Count | obra/superpowers skills 15 — confirmed unchanged (Agent 1: 15 subdirectories in skills/) | COMPLETE (RECURRING — no action) |
+| 16 | LOW | Count | mattpocock/skills skills 40 — confirmed (Agent 1: 31 active + 9 in-progress = 40; matches current) | COMPLETE (RECURRING — no action) |
+| 17 | LOW | Count | Fission-AI/OpenSpec skills 13 (Agent 2: 13 root skills; vs current 17; counts-don't-fall) | INVALID (RECURRING — counts-don't-fall; keep 17s) |
+| 18 | LOW | Count | humanlayer/humanlayer skills 29 — confirmed unchanged (Agent 2: 29 in .claude/skills/) | COMPLETE (RECURRING — no action) |
+| 19 | LOW | Count | gsd-build/GSD agents 33, skills 0 — confirmed unchanged (Agent 2: direct enumeration; archived) | COMPLETE (RECURRING — no action) |
+| 20 | LOW | Count | gsd-build/GSD commands 67 (Agent 2: 67 visible; vs current 85; archived; counts-don't-fall) | INVALID (RECURRING — counts-don't-fall; archived; keep 85c) |
+| 21 | LOW | Count | garrytan/gstack skills 65 (Agent 2: README states 65 top-level skills; vs current 66; counts-don't-fall) | INVALID (RECURRING — counts-don't-fall; keep 66s) |
+| 22 | LOW | Count | bmad-code-org/BMAD agents 6 (Agent 2: 6 in skills/method/; vs current 11; counts-don't-fall; src/bmm-skills/ path no longer exists — now skills/method/) | INVALID (RECURRING — counts-don't-fall; keep 11a) |
+| 23 | LOW | Count | bmad-code-org/BMAD skills 31 (Agent 2: 31 counted; vs current 32; counts-don't-fall) | INVALID (RECURRING — counts-don't-fall; keep 32s) |
+| 24 | LOW | Count | EveryInc/CE agents 0, commands 1 — confirmed unchanged (Agent 2: direct) | COMPLETE (RECURRING — no action) |
+| 25 | LOW | Count | EveryInc/CE skills 39 (Agent 2: 39 enumerated; vs current 40; counts-don't-fall) | INVALID (RECURRING — counts-don't-fall; keep 40s) |
+| 26 | LOW | Count | Yeachan-Heo/omc agents 19, skills 85, commands 21 — confirmed unchanged (Agent 2: direct enumeration) | COMPLETE (RECURRING — no action) |
+| 27 | LOW | Workflow | All workflow changes deferred — spec-kit constitution chain, ECC top/sub shifts, superpowers adds executing-plans, mattpocock drops to-spec/to-tickets/implement/pr chain, OpenSpec drops verify-change, GSD drops new-milestone/complete-milestone, gstack drops land-and-deploy/retro, BMAD adds bmad-setup/agent-architect/agent-po, CE 4-step shortform, humanlayer generic session-create chain, omc adds deepinit/plan chain | ON HOLD (RECURRING — workflow oscillation across all repos; keep existing pipelines; 13th consecutive run) |
+| 28 | LOW | Sort | Sort order 345k>337k>321k>155k>144k>99.7k(OOS)>76.9k>64.1k>56.6k>41.3k>26.4k>13.0k — relative positions unchanged | COMPLETE (no re-sort needed) |
+| 29 | INFO | Infra | shields.io blocked (empty responses — RECURRING for 13th consecutive run); WebFetch HTML used for all 11 star verifications | ON HOLD (RECURRING — WebFetch/HTML method confirmed authoritative) |
+
+---
+
+## [2026-12-13 09:16 AM PKT] Development Workflows Update
+
+| # | Priority | Type | Action | Status |
+|---|----------|------|--------|--------|
+| 1 | HIGH | Star | Update mattpocock/skills ★ 345k → 346k (WebFetch HTML: 345.7k; star button 346k; stars-confirmed) | COMPLETE (NEW — updated README table) |
+| 2 | HIGH | Star | Update affaan-m/ECC ★ 321k → 322k (WebFetch HTML: 321.9k; star button 322k; stars-confirmed) | COMPLETE (NEW — updated README table) |
+| 3 | HIGH | Star | Update Fission-AI/OpenSpec ★ 76.9k → 77k (WebFetch HTML: 77.0k; stars-confirmed) | COMPLETE (NEW — updated README table) |
+| 4 | LOW | Star | obra/superpowers 337k — no change (Agent 1: 336,900; rounds to 337k) | COMPLETE (RECURRING — no action) |
+| 5 | LOW | Star | github/spec-kit 155k — no change (Agent 1: 155,400; rounds to 155k) | COMPLETE (RECURRING — no action) |
+| 6 | LOW | Star | garrytan/gstack 144k — no change (Agent 2: 143,800; rounds to 144k) | COMPLETE (RECURRING — no action) |
+| 7 | LOW | Star | gsd-build/GSD 64.1k — no change (archived; Agent 2: ~64,000; stars-don't-fall) | COMPLETE (RECURRING — no action) |
+| 8 | LOW | Star | bmad-code-org/BMAD 56.6k — no change (Agent 2: 56,600) | COMPLETE (RECURRING — no action) |
+| 9 | LOW | Star | Yeachan-Heo/omc 41.3k — no change (Agent 2: 41,300) | COMPLETE (RECURRING — no action) |
+| 10 | LOW | Star | EveryInc/CE 26.4k — no change (Agent 2: 26,400) | COMPLETE (RECURRING — no action) |
+| 11 | LOW | Star | humanlayer/humanlayer 13.0k — no change (Agent 2: 13,000) | COMPLETE (RECURRING — no action) |
+| 12 | LOW | Count | affaan-m/ECC agents 72 (Agent 1: 72; vs current 75; counts-don't-fall) | INVALID (RECURRING — counts-don't-fall; keep 75a) |
+| 13 | LOW | Count | affaan-m/ECC commands 99, skills 328 — confirmed unchanged | COMPLETE (RECURRING — no action) |
+| 14 | LOW | Count | github/spec-kit commands 9 — confirmed unchanged | COMPLETE (RECURRING — no action) |
+| 15 | LOW | Count | obra/superpowers skills 15 — confirmed unchanged | COMPLETE (RECURRING — no action) |
+| 16 | LOW | Count | mattpocock/skills skills 40 — confirmed | COMPLETE (RECURRING — no action) |
+| 17 | LOW | Count | Fission-AI/OpenSpec skills 13 (Agent 2: 13; vs current 17; counts-don't-fall) | INVALID (RECURRING — counts-don't-fall; keep 17s) |
+| 18 | LOW | Count | humanlayer/humanlayer skills 29 — confirmed unchanged | COMPLETE (RECURRING — no action) |
+| 19 | LOW | Count | gsd-build/GSD agents 33, skills 0 — confirmed unchanged (archived) | COMPLETE (RECURRING — no action) |
+| 20 | LOW | Count | gsd-build/GSD commands 67 (Agent 2: 67; vs current 85; counts-don't-fall; archived) | INVALID (RECURRING — counts-don't-fall; keep 85c) |
+| 21 | LOW | Count | garrytan/gstack skills 65 (Agent 2: 65; vs current 66; counts-don't-fall) | INVALID (RECURRING — counts-don't-fall; keep 66s) |
+| 22 | LOW | Count | bmad-code-org/BMAD agents 0 (Agent 2: 0 agent .md files; vs current 11; counts-don't-fall) | INVALID (RECURRING — counts-don't-fall; keep 11a) |
+| 23 | LOW | Count | bmad-code-org/BMAD skills 31 (Agent 2: 31; vs current 32; counts-don't-fall) | INVALID (RECURRING — counts-don't-fall; keep 32s) |
+| 24 | LOW | Count | EveryInc/CE agents 0, commands 1 — confirmed unchanged | COMPLETE (RECURRING — no action) |
+| 25 | LOW | Count | EveryInc/CE skills 39 (Agent 2: 39; vs current 40; counts-don't-fall) | INVALID (RECURRING — counts-don't-fall; keep 40s) |
+| 26 | LOW | Count | Yeachan-Heo/omc agents 19, skills 85, commands 21 — confirmed unchanged | COMPLETE (RECURRING — no action) |
+| 27 | LOW | Workflow | All workflow changes deferred — mattpocock drops/reorders setup-first chain, ECC ecc:plan chain, superpowers drops receiving-code-review, OpenSpec drops verify-change, GSD simplified/archived pipeline, gstack drops retro step, BMAD clarify/plan/design/slice chain, CE commit-push-pr name, humanlayer fetch-ticket chain, omc deep-interview/team-plan chain | ON HOLD (RECURRING — workflow oscillation across all repos; keep existing pipelines; 14th consecutive run) |
+| 28 | LOW | Sort | Sort order 346k>337k>322k>155k>144k>99.7k(OOS)>77k>64.1k>56.6k>41.3k>26.4k>13.0k — relative positions unchanged | COMPLETE (no re-sort needed) |
+| 29 | INFO | Infra | shields.io blocked (empty responses — RECURRING for 14th consecutive run); WebFetch HTML used for 3 repos with detected star increases (mattpocock, ECC, OpenSpec) | ON HOLD (RECURRING — WebFetch/HTML method confirmed authoritative) |
+
+---
+
+## [2026-12-14 09:14 AM PKT] Development Workflows Update
+
+| # | Priority | Type | Action | Status |
+|---|----------|------|--------|--------|
+| 1 | HIGH | Star | Update affaan-m/ECC ★ 322k → 323k (WebFetch HTML: 322.5k About; button 323k; stars-confirmed) | COMPLETE (RECURRING — updated README table) |
+| 2 | MED | Star | Update EveryInc/CE ★ 26.4k → 26.5k (WebFetch HTML: 26.5k; stars-confirmed) | COMPLETE (NEW — updated README table) |
+| 3 | LOW | Star | mattpocock/skills 346k — no change (WebFetch: 346.5k About, 346k button; rounds to 346k) | COMPLETE (RECURRING — no action) |
+| 4 | LOW | Star | obra/superpowers 337k — no change (WebFetch: 337.4k About, 337k button) | COMPLETE (RECURRING — no action) |
+| 5 | LOW | Star | github/spec-kit 155k — no change (WebFetch: 155.5k About, 155k button) | COMPLETE (RECURRING — no action) |
+| 6 | LOW | Star | garrytan/gstack 144k — no change (WebFetch: 143.9k About, 144k button) | COMPLETE (RECURRING — no action) |
+| 7 | LOW | Star | Fission-AI/OpenSpec 77k — no change (WebFetch: 77.0k; confirmed) | COMPLETE (RECURRING — no action) |
+| 8 | LOW | Star | gsd-build/GSD 64.1k — keep (WebFetch: 64.0k; stars-don't-fall from 64.1k; archived) | COMPLETE (RECURRING — no action) |
+| 9 | LOW | Star | bmad-code-org/BMAD 56.6k — no change (WebFetch: 56.6k; confirmed) | COMPLETE (RECURRING — no action) |
+| 10 | LOW | Star | Yeachan-Heo/omc 41.3k — no change (WebFetch: 41.3k; confirmed) | COMPLETE (RECURRING — no action) |
+| 11 | LOW | Star | humanlayer/humanlayer 13.0k — no change (WebFetch: 13.0k; confirmed) | COMPLETE (RECURRING — no action) |
+| 12 | LOW | Count | affaan-m/ECC agents 72 (Agent 1: 72; vs current 75; counts-don't-fall) | INVALID (RECURRING — counts-don't-fall; keep 75a) |
+| 13 | LOW | Count | affaan-m/ECC commands 99, skills 328 — confirmed unchanged | COMPLETE (RECURRING — no action) |
+| 14 | LOW | Count | github/spec-kit commands 9 — confirmed unchanged | COMPLETE (RECURRING — no action) |
+| 15 | LOW | Count | obra/superpowers skills 15 — confirmed unchanged | COMPLETE (RECURRING — no action) |
+| 16 | LOW | Count | mattpocock/skills skills 40 — confirmed (31 published + 9 in-progress = 40) | COMPLETE (RECURRING — no action) |
+| 17 | LOW | Count | Fission-AI/OpenSpec skills 13 (Agent 2: 13; vs current 17; counts-don't-fall) | INVALID (RECURRING — counts-don't-fall; keep 17s) |
+| 18 | LOW | Count | humanlayer/humanlayer skills 29 — confirmed unchanged | COMPLETE (RECURRING — no action) |
+| 19 | LOW | Count | gsd-build/GSD agents 33, skills 0 — confirmed unchanged (archived) | COMPLETE (RECURRING — no action) |
+| 20 | LOW | Count | gsd-build/GSD commands 67 (Agent 2: 67; vs current 85; counts-don't-fall; archived) | INVALID (RECURRING — counts-don't-fall; keep 85c) |
+| 21 | LOW | Count | garrytan/gstack skills 65 (Agent 2: 65; vs current 66; counts-don't-fall) | INVALID (RECURRING — counts-don't-fall; keep 66s) |
+| 22 | LOW | Count | bmad-code-org/BMAD agents 6 (Agent 2: 6; vs current 11; counts-don't-fall) | INVALID (RECURRING — counts-don't-fall; keep 11a) |
+| 23 | LOW | Count | bmad-code-org/BMAD skills 29 (Agent 2: 29; vs current 32; counts-don't-fall) | INVALID (RECURRING — counts-don't-fall; keep 32s) |
+| 24 | LOW | Count | EveryInc/CE agents 0, commands 1 — confirmed unchanged | COMPLETE (RECURRING — no action) |
+| 25 | LOW | Count | EveryInc/CE skills 39 (Agent 2: 39; vs current 40; counts-don't-fall) | INVALID (RECURRING — counts-don't-fall; keep 40s) |
+| 26 | LOW | Count | Yeachan-Heo/omc agents 19, skills 85, commands 21 — confirmed unchanged | COMPLETE (RECURRING — no action) |
+| 27 | LOW | Workflow | All workflow changes deferred — spec-kit constitution chain, ECC tdd-workflow step, superpowers dropping receiving-code-review, mattpocock setup-first chain, GSD mvp-phase insertion, OpenSpec adds openspec-init step, gstack adds plan-ceo-review/plan-eng-review sub-loops, BMAD v7 install+clarify+plan chain, CE ce-commit-push-pr rename, humanlayer add-task/review-plan chain, omc deep-interview/autopilot chain | ON HOLD (RECURRING — workflow oscillation across all repos; keep existing pipelines; 15th consecutive run) |
+| 28 | LOW | Sort | Sort order 346k>337k>323k>155k>144k>99.7k(OOS)>77k>64.1k>56.6k>41.3k>26.5k>13.0k — relative positions unchanged | COMPLETE (no re-sort needed) |
+| 29 | INFO | Infra | shields.io blocked (empty responses — RECURRING for 15th consecutive run); WebFetch HTML used for all 11 star verifications | ON HOLD (RECURRING — WebFetch/HTML method confirmed authoritative) |
