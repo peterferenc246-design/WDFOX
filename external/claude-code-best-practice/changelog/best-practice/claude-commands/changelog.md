@@ -1942,3 +1942,61 @@ _No frontmatter or command drift (20 frontmatter fields, 99 built-in commands st
 | 1 | LOW | Changed Argument | `/help` — v2.1.326 changelog adds `/help <command>` for per-command help; official docs table not yet updated | ✋ ON HOLD (recurring since 2026-11-18 — official docs still do not reflect this change) |
 
 _No frontmatter or command drift (20 frontmatter fields, 99 built-in commands still in sync). Version badge date updated._
+
+---
+
+## [2026-12-08 11:04 AM PKT] Claude Code v2.1.339
+
+| # | Priority | Type | Action | Status |
+|---|----------|------|--------|--------|
+| 1 | LOW | Changed Argument | `/help` — v2.1.326 changelog adds `/help <command>` for per-command help; official docs table not yet updated | ✋ ON HOLD (recurring since 2026-11-18 — official docs still do not reflect this change) |
+
+_No frontmatter or command drift (20 frontmatter fields, 99 built-in commands still in sync). Version badge bumped v2.1.337 → v2.1.339._
+
+---
+
+## [2026-12-09 11:04 AM PKT] Claude Code v2.1.340
+
+| # | Priority | Type | Action | Status |
+|---|----------|------|--------|--------|
+| 1 | LOW | Changed Argument | `/help` — v2.1.326 changelog adds `/help <command>` for per-command help; official docs table not yet updated | ✋ ON HOLD (recurring since 2026-11-18 — official docs still do not reflect this change) |
+
+_No frontmatter or command drift (20 frontmatter fields, 99 built-in commands still in sync). Version badge bumped v2.1.339 → v2.1.340._
+
+---
+
+## [2026-12-10 11:04 AM PKT] Claude Code v2.1.341
+
+No priority action items — report is fully in sync with official documentation (20 frontmatter fields, 99 built-in commands). Version badge bumped v2.1.340 → v2.1.341.
+
+---
+
+## [2026-12-11 11:04 AM PKT] Claude Code v2.1.345
+
+| # | Priority | Type | Action | Status |
+|---|----------|------|--------|--------|
+| 1 | LOW | Renamed Command | `/release-notes` → `/changelog` per v2.1.345 changelog — official docs table still lists `/release-notes`; when docs catch up, update row 41 to `/changelog` with alias `/release-notes` and note "shows what's new since your last update; supports search" | ✋ ON HOLD (changelog-only — official docs still list `/release-notes`; defer until docs catch up) |
+| 2 | LOW | Changed Argument | `/help` — v2.1.326 changelog adds `/help <command>` for per-command help; official docs table not yet updated | ✋ ON HOLD (recurring since 2026-11-18 — official docs still do not reflect this change) |
+
+_No frontmatter or command drift (20 frontmatter fields, 99 built-in commands still in sync). Version badge bumped v2.1.341 → v2.1.345._
+
+---
+
+## [2026-12-12 11:04 AM PKT] Claude Code v2.1.346
+
+| # | Priority | Type | Action | Status |
+|---|----------|------|--------|--------|
+| 1 | HIGH | Renamed Command | Rename `/release-notes` → `/changelog` at row #41 in Debug tag — official docs now show `/changelog` as primary with `/release-notes` as alias; description updated to "Browse and search the release notes for each version. Requires Claude Code v2.1.345 or later. Alias: `/release-notes`"; resolves ON HOLD from 2026-12-11 | ✅ COMPLETE (row #41 updated to `/changelog`; count unchanged at 99; version badge bumped v2.1.345 → v2.1.346) |
+| 2 | LOW | Changed Argument | `/help` — v2.1.326 changelog adds `/help <command>` for per-command help; official docs table not yet updated | ✋ ON HOLD (recurring since 2026-11-18 — official docs still do not reflect this change) |
+
+---
+
+## [2026-12-13 11:04 AM PKT] Claude Code v2.1.346
+
+No priority action items — report is fully in sync with official documentation (20 frontmatter fields, 99 built-in commands). Version badge date bumped Dec 12 → Dec 13, 2026.
+
+---
+
+## [2026-12-14 11:04 AM PKT] Claude Code v2.1.346
+
+No priority action items — report is fully in sync with official documentation (20 frontmatter fields, 99 built-in commands). Version badge date bumped Dec 13 → Dec 14, 2026.
