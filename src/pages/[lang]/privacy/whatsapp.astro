@@ -1,0 +1,36 @@
+---
+import { readFileSync } from "node:fs";
+import { locales, type Locale } from "../../../data/content";
+
+export function getStaticPaths() {
+  return locales.map(lang => ({ params: { lang } }));
+}
+const lang = Astro.params.lang as Locale;
+const source = readFileSync("public/privacy/whatsapp/index.html", "utf8");
+const article = source.split('<article id="' + lang + '"')[1]?.split('</article>')[0];
+if (!article) throw new Error("Missing WhatsApp translation: " + lang);
+const body = article.slice(article.indexOf(">") + 1);
+const title = body.match(/<h1>(.*?)<\/h1>/)?.[1];
+const css = source.split("<style>")[1].split("</style>")[0];
+const names = {de:"Deutsch",sk:"Slovenčina",en:"English",fr:"Français",hr:"Hrvatski",it:"Italiano",es:"Español",pl:"Polski",sv:"Svenska"};
+const pathFor = (code: Locale) => `/${code}/privacy/whatsapp/`;
+const base = "https://www.foxprof.club";
+---
+<!doctype html>
+<html lang={lang}>
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>{title} | WhatsApp Business · WebDesignFOX</title>
+<link rel="canonical" href={base + pathFor(lang)} />
+{locales.map(code => <link rel="alternate" hreflang={code} href={base + pathFor(code)} />)}
+<link rel="alternate" hreflang="x-default" href={base + "/privacy/whatsapp/"} />
+<link rel="icon" href="/favicon.svg" />
+<style is:inline set:html={css}></style>
+</head>
+<body>
+<header><div class="wrap"><a class="brand" href={`/${lang}/`}>WebDesign<span>FOX</span></a>
+<nav>{locales.map(code => <a lang={code} hreflang={code} href={pathFor(code)} aria-current={code === lang ? "page" : undefined}>{code === lang ? <strong>{names[code]}</strong> : names[code]}</a>)}</nav>
+</div></header>
+<main class="wrap"><article set:html={body} /></main>
+</body></html>
