@@ -2201,3 +2201,121 @@ No new drift detected — frontmatter fields (20) and bundled skills (31 in repo
 | 8 | LOW | Description Update | Add alias note to `code-review` row: `/review` is an alias since v2.1.223 | ✋ ON HOLD (recurring from 2026-11-23; autonomous run defers description edits to human review) |
 | 9 | LOW | Description Update | Add alias note to `doctor` row: `/checkup` is an alias since v2.1.205 | ✋ ON HOLD (recurring from 2026-11-23; autonomous run defers description edits to human review) |
 | 10 | LOW | Potential New Skill | Investigate `ship-local` — appears in name-conflict table in official docs alongside `ship` and `steward`; no description or version available yet | ✋ ON HOLD (recurring from 2026-11-25; insufficient docs context — no description, no version introduced; needs human review before adding) |
+
+---
+
+## [2026-12-15 10:03 AM PKT] Claude Code v2.1.347
+
+No new drift detected — frontmatter fields (20) and bundled skills (31 in report vs 26 tagged [Skill] in official docs) are unchanged from previous run. No new bundled skills or frontmatter fields in v2.1.334–v2.1.347. Version badge updated v2.1.346 → v2.1.347, Last Updated date updated Dec 14 → Dec 15. Ten recurring ON HOLD items continue. Notable v2.1.334–v2.1.347 changes (behaviour only, no new fields): v2.1.339 added 64 KB frontmatter load-limit guard; v2.1.337 added "Run in background" for running skills (`background: false` keeps it in conversation); v2.1.336 fixed `disable-model-invocation: true` refusals; v2.1.334 fixed nested-braces expansion in `paths`.
+
+| # | Priority | Type | Action | Status |
+|---|----------|------|--------|--------|
+| 1 | HIGH | Removed Skill | Remove `review` (row 15) — confirmed alias of `/code-review` since v2.1.223; skills page states "Its alias `/review` is also bundled" confirming alias-only status; row 15 description still describes pre-v2.1.223 standalone fast-single-pass PR review behavior. Count should update 31→30 after removal | ✋ ON HOLD (recurring from 2026-07-30; autonomous run cannot remove without human review) |
+| 2 | MED | Potential Removed Skill | `security-review` (row 16) — official docs state "A few built-in commands are also available through the Skill tool, including `/init` and `/security-review`", classifying it as a built-in command reachable via Skill tool, not a distinct bundled skill; commands reference carries no [Skill] marker; no changelog corroboration of removal in last 10 versions (v2.1.334–v2.1.347) | ✋ ON HOLD (recurring from 2026-07-30; awaiting human review before removing or reclassifying) |
+| 3 | MED | Potential Removed Skill | `skill-doctor` (row 18) — commands reference does not mark it [Skill]; official docs list it as a built-in command requiring v2.1.252+; docs-rendering inconsistency persists across multiple runs; no changelog corroboration of removal in last 10 versions (v2.1.334–v2.1.347) | ✋ ON HOLD (recurring from 2026-09-15; awaiting human review before removing or reclassifying) |
+| 4 | MED | Potential Removed Skill | `plugin-authoring` (row 25) — commands reference does not mark it [Skill]; docs describe it as "a skill from a built-in plugin, which you can turn off in `/plugin`"; no changelog corroboration of removal in last 10 versions (v2.1.334–v2.1.347) | ✋ ON HOLD (recurring from 2026-10-17; awaiting human review before removing or reclassifying) |
+| 5 | MED | Potential Removed Skill | `artifact-design` (row 24) — commands reference does not mark it [Skill]; confirmed bundled via changelog v2.1.281 "the bundled artifact-design skill"; appears model-invoked only; no changelog corroboration of removal in last 10 versions (v2.1.334–v2.1.347) | ✋ ON HOLD (recurring from 2026-11-14; awaiting human review before removing or reclassifying) |
+| 6 | MED | Description Update | Update `loop` row: description says "up to 3 days" but `/loop` has run for up to 30 days since v2.1.329 — update to "up to 30 days" | ✋ ON HOLD (recurring from 2026-11-23; autonomous run defers description edits to human review) |
+| 7 | LOW | Potential New Skill | Investigate `computer-use` as a possible bundled skill — v2.1.332 changed it to a "reserved skill name on Macs with computer use on", suggesting a bundled implementation exists on Mac; not explicitly listed as bundled in official docs or changelog | ✋ ON HOLD (recurring from 2026-11-30; reserved-name vs bundled-skill ambiguity; needs human review before adding) |
+| 8 | LOW | Description Update | Add alias note to `code-review` row: `/review` is an alias since v2.1.223 | ✋ ON HOLD (recurring from 2026-11-23; autonomous run defers description edits to human review) |
+| 9 | LOW | Description Update | Add alias note to `doctor` row: `/checkup` is an alias since v2.1.205 | ✋ ON HOLD (recurring from 2026-11-23; autonomous run defers description edits to human review) |
+| 10 | LOW | Potential New Skill | Investigate `ship-local` — appears in name-conflict table in official docs alongside `ship` and `steward`; no description or version available yet | ✋ ON HOLD (recurring from 2026-11-25; insufficient docs context — no description, no version introduced; needs human review before adding) |
+
+---
+
+## [2026-12-16 10:03 AM PKT] Claude Code v2.1.348
+
+No new drift detected — frontmatter fields (20) and bundled skills (31 in report vs 12 named on Skills page, full reference on Commands page) are unchanged from previous run. No new bundled skills or frontmatter fields in v2.1.339–v2.1.348. Version badge updated v2.1.347 → v2.1.348, Last Updated date updated Dec 15 → Dec 16. Ten recurring ON HOLD items continue.
+
+| # | Priority | Type | Action | Status |
+|---|----------|------|--------|--------|
+| 1 | HIGH | Removed Skill | Remove `review` (row 15) — confirmed alias of `/code-review` since v2.1.223; skills page states "Its alias `/review` is also bundled" confirming alias-only status; row 15 description still describes pre-v2.1.223 standalone fast-single-pass PR review behavior. Count should update 31→30 after removal | ✋ ON HOLD (recurring from 2026-07-30; autonomous run cannot remove without human review) |
+| 2 | MED | Potential Removed Skill | `security-review` (row 16) — official docs state "A few built-in commands are also available through the Skill tool, including `/init` and `/security-review`", classifying it as a built-in command reachable via Skill tool, not a distinct bundled skill; commands reference carries no [Skill] marker; no changelog corroboration of removal in last 10 versions (v2.1.339–v2.1.348) | ✋ ON HOLD (recurring from 2026-07-30; awaiting human review before removing or reclassifying) |
+| 3 | MED | Potential Removed Skill | `skill-doctor` (row 18) — commands reference does not mark it [Skill]; official docs list it as a built-in command requiring v2.1.252+; docs-rendering inconsistency persists across multiple runs; no changelog corroboration of removal in last 10 versions (v2.1.339–v2.1.348) | ✋ ON HOLD (recurring from 2026-09-15; awaiting human review before removing or reclassifying) |
+| 4 | MED | Potential Removed Skill | `plugin-authoring` (row 25) — commands reference does not mark it [Skill]; docs describe it as "a skill from a built-in plugin, which you can turn off in `/plugin`"; no changelog corroboration of removal in last 10 versions (v2.1.339–v2.1.348) | ✋ ON HOLD (recurring from 2026-10-17; awaiting human review before removing or reclassifying) |
+| 5 | MED | Potential Removed Skill | `artifact-design` (row 24) — commands reference does not mark it [Skill]; confirmed bundled via changelog v2.1.281 "the bundled artifact-design skill"; appears model-invoked only; no changelog corroboration of removal in last 10 versions (v2.1.339–v2.1.348) | ✋ ON HOLD (recurring from 2026-11-14; awaiting human review before removing or reclassifying) |
+| 6 | MED | Description Update | Update `loop` row: description says "up to 3 days" but `/loop` has run for up to 30 days since v2.1.329 — update to "up to 30 days" | ✋ ON HOLD (recurring from 2026-11-23; autonomous run defers description edits to human review) |
+| 7 | LOW | Potential New Skill | Investigate `computer-use` as a possible bundled skill — v2.1.332 changed it to a "reserved skill name on Macs with computer use on", suggesting a bundled implementation exists on Mac; not explicitly listed as bundled in official docs or changelog | ✋ ON HOLD (recurring from 2026-11-30; reserved-name vs bundled-skill ambiguity; needs human review before adding) |
+| 8 | LOW | Description Update | Add alias note to `code-review` row: `/review` is an alias since v2.1.223 | ✋ ON HOLD (recurring from 2026-11-23; autonomous run defers description edits to human review) |
+| 9 | LOW | Description Update | Add alias note to `doctor` row: `/checkup` is an alias since v2.1.205 | ✋ ON HOLD (recurring from 2026-11-23; autonomous run defers description edits to human review) |
+| 10 | LOW | Potential New Skill | Investigate `ship-local` — appears in name-conflict table in official docs alongside `ship` and `steward`; no description or version available yet | ✋ ON HOLD (recurring from 2026-11-25; insufficient docs context — no description, no version introduced; needs human review before adding) |
+
+---
+
+## [2026-12-18 10:03 AM PKT] Claude Code v2.1.352
+
+No new frontmatter fields or bundled skills in v2.1.340–v2.1.352 (frontmatter 20/20 match; `/eval-builder` already tracked). One new description drift (`design-sync`). Version badge v2.1.348 → v2.1.352. Ten recurring ON HOLD items continue; no removals executed.
+
+| # | Priority | Type | Action | Status |
+|---|----------|------|--------|--------|
+| 1 | HIGH | Removed Skill | Remove `review` (row 15) — confirmed alias of `/code-review` since v2.1.223; skills page states "Its alias `/review` is also bundled" confirming alias-only status; row 15 description still describes pre-v2.1.223 standalone fast-single-pass PR review behavior. Count should update 31→30 after removal | ✋ ON HOLD (recurring from 2026-07-30; autonomous run cannot remove without human review) |
+| 2 | MED | Potential Removed Skill | `security-review` (row 16) — official docs state "A few built-in commands are also available through the Skill tool, including `/init` and `/security-review`", classifying it as a built-in command reachable via Skill tool, not a distinct bundled skill; commands reference carries no [Skill] marker; no changelog corroboration of removal in last 10 versions (v2.1.340–v2.1.352) | ✋ ON HOLD (recurring from 2026-07-30; awaiting human review before removing or reclassifying) |
+| 3 | MED | Potential Removed Skill | `skill-doctor` (row 18) — commands reference does not mark it [Skill]; official docs list it as a built-in command requiring v2.1.252+; docs-rendering inconsistency persists across multiple runs; no changelog corroboration of removal in last 10 versions (v2.1.340–v2.1.352) | ✋ ON HOLD (recurring from 2026-09-15; awaiting human review before removing or reclassifying) |
+| 4 | MED | Potential Removed Skill | `plugin-authoring` (row 25) — commands reference does not mark it [Skill]; docs describe it as "a skill from a built-in plugin, which you can turn off in `/plugin`"; no changelog corroboration of removal in last 10 versions (v2.1.340–v2.1.352) | ✋ ON HOLD (recurring from 2026-10-17; awaiting human review before removing or reclassifying) |
+| 5 | MED | Potential Removed Skill | `artifact-design` (row 24) — commands reference does not mark it [Skill]; confirmed bundled via changelog v2.1.281 "the bundled artifact-design skill"; appears model-invoked only; no changelog corroboration of removal in last 10 versions (v2.1.340–v2.1.352) | ✋ ON HOLD (recurring from 2026-11-14; awaiting human review before removing or reclassifying) |
+| 6 | MED | Description Update | Update `loop` row: description says "up to 3 days" but `/loop` has run for up to 30 days since v2.1.329 — update to "up to 30 days" | ✋ ON HOLD (recurring from 2026-11-23; autonomous run defers description edits to human review) |
+| 7 | LOW | Potential New Skill | Investigate `computer-use` as a possible bundled skill — v2.1.332 changed it to a "reserved skill name on Macs with computer use on", suggesting a bundled implementation exists on Mac; not explicitly listed as bundled in official docs or changelog | ✋ ON HOLD (recurring from 2026-11-30; reserved-name vs bundled-skill ambiguity; needs human review before adding) |
+| 8 | LOW | Description Update | Add alias note to `code-review` row: `/review` is an alias since v2.1.223 | ✋ ON HOLD (recurring from 2026-11-23; autonomous run defers description edits to human review) |
+| 9 | LOW | Description Update | Add alias note to `doctor` row: `/checkup` is an alias since v2.1.205 | ✋ ON HOLD (recurring from 2026-11-23; autonomous run defers description edits to human review) |
+| 10 | LOW | Potential New Skill | Investigate `ship-local` — appears in name-conflict table in official docs alongside `ship` and `steward`; no description or version available yet | ✋ ON HOLD (recurring from 2026-11-25; insufficient docs context — no description, no version introduced; needs human review before adding) |
+| 11 | MED | Description Update | Update `design-sync` row (12): v2.1.349 changed `/design-sync` to publish only to Design System artifacts (standalone Claude Design closed); report still says "upload it to Claude Design… closes December 14, 2026". Docs now say "Publish your repo's React design system to claude.ai as a Design System artifact" | ✋ ON HOLD (autonomous run defers description edits to human review) |
+
+---
+
+## [2026-12-19 10:02 AM PKT] Claude Code v2.1.353
+
+No new frontmatter fields (20/20 match) or bundled skills in v2.1.341–v2.1.353 (`/eval-builder` already tracked). Eleven recurring ON HOLD items continue; no removals or description edits executed. Version badge v2.1.352 → v2.1.353.
+
+| # | Priority | Type | Action | Status |
+|---|----------|------|--------|--------|
+| 1 | HIGH | Removed Skill | Remove `review` (row 15) — alias of `/code-review` since v2.1.223; row description stale. Count would go 31→30 after removal | ✋ ON HOLD (recurring from 2026-07-30; autonomous run cannot remove without human review) |
+| 2 | MED | Potential Removed Skill | `security-review` (row 16) — plain command in commands reference, still invocable via Skill tool; not removed upstream | ✋ ON HOLD (recurring from 2026-07-30; awaiting human review) |
+| 3 | MED | Potential Removed Skill | `skill-doctor` (row 18) — not labelled Skill in commands reference; changelog v2.1.261 confirms introduction | ✋ ON HOLD (recurring from 2026-09-15; awaiting human review) |
+| 4 | MED | Potential Removed Skill | `plugin-authoring` (row 25) — skill from a built-in plugin, not labelled bundled Skill | ✋ ON HOLD (recurring from 2026-10-17; awaiting human review) |
+| 5 | MED | Potential Removed Skill | `artifact-design` (row 24) — not in commands reference; changelog v2.1.281 still calls it bundled | ✋ ON HOLD (recurring from 2026-11-14; awaiting human review) |
+| 6 | MED | Description Update | Update `loop` row: "up to 3 days" → "up to 30 days" (since v2.1.329) | ✋ ON HOLD (recurring from 2026-11-23; autonomous run defers description edits to human review) |
+| 7 | MED | Description Update | Update `design-sync` row (12): standalone Claude Design closed (v2.1.349); docs now say publish as a Design System artifact | ✋ ON HOLD (recurring from 2026-12-18; autonomous run defers description edits to human review) |
+| 8 | LOW | Potential New Skill | Investigate `computer-use` as possible bundled skill (reserved skill name on Macs since v2.1.332) | ✋ ON HOLD (recurring from 2026-11-30; needs human review) |
+| 9 | LOW | Description Update | Add alias note to `code-review` row: `/review` is an alias since v2.1.223 | ✋ ON HOLD (recurring from 2026-11-23; autonomous run defers description edits to human review) |
+| 10 | LOW | Description Update | Add alias note to `doctor` row: `/checkup` is an alias since v2.1.205 | ✋ ON HOLD (recurring from 2026-11-23; autonomous run defers description edits to human review) |
+| 11 | LOW | Potential New Skill | Investigate `ship-local` — appears in docs name-conflict table; no description/version available | ✋ ON HOLD (recurring from 2026-11-25; insufficient docs context) |
+
+---
+
+## [2026-12-20 10:02 AM PKT] Claude Code v2.1.353
+
+No drift detected: frontmatter fields 20/20 match official docs; no bundled skills added or removed in v2.1.341–v2.1.353 (`/eval-builder` already tracked; v2.1.349 removal of `/design-login`, `/design consent`, `/design revoke` was never in our table). Eleven recurring ON HOLD items continue; no removals or description edits executed in this autonomous run.
+
+| # | Priority | Type | Action | Status |
+|---|----------|------|--------|--------|
+| 1 | HIGH | Removed Skill | Remove `review` (row 15) — alias of `/code-review` since v2.1.223; row description stale. Count would go 31→30 after removal | ✋ ON HOLD (recurring from 2026-07-30; autonomous run cannot remove without human review) |
+| 2 | MED | Potential Removed Skill | `security-review` (row 16) — built-in command invocable via Skill tool, not marked Skill in commands reference | ✋ ON HOLD (recurring from 2026-07-30; awaiting human review) |
+| 3 | MED | Potential Removed Skill | `skill-doctor` (row 18) — not marked Skill in commands reference; docs say requires v2.1.252+ while report says introduced v2.1.261 (version conflict to verify) | ✋ ON HOLD (recurring from 2026-09-15; awaiting human review) |
+| 4 | MED | Potential Removed Skill | `plugin-authoring` (row 25) — skill from a built-in plugin (v2.1.287+), not marked Skill in commands reference | ✋ ON HOLD (recurring from 2026-10-17; awaiting human review) |
+| 5 | MED | Potential Removed Skill | `artifact-design` (row 24) — absent from both docs pages; still available in live sessions and called bundled in changelog v2.1.281 | ✋ ON HOLD (recurring from 2026-11-14; awaiting human review) |
+| 6 | MED | Description Update | Update `loop` row: "up to 3 days" → "up to 30 days" (since v2.1.329) | ✋ ON HOLD (recurring from 2026-11-23; autonomous run defers description edits to human review) |
+| 7 | MED | Description Update | Update `design-sync` row (12): standalone Claude Design has closed (v2.1.349); docs say publish as a Design System artifact | ✋ ON HOLD (recurring from 2026-12-18; autonomous run defers description edits to human review) |
+| 8 | LOW | Potential New Skill | Investigate `computer-use` as possible bundled skill (reserved skill name on Macs since v2.1.332) | ✋ ON HOLD (recurring from 2026-11-30; needs human review) |
+| 9 | LOW | Description Update | Add alias note to `code-review` row: `/review` is an alias since v2.1.223 | ✋ ON HOLD (recurring from 2026-11-23; autonomous run defers description edits to human review) |
+| 10 | LOW | Description Update | Add alias note to `doctor` row: `/checkup` is an alias since v2.1.205 | ✋ ON HOLD (recurring from 2026-11-23; autonomous run defers description edits to human review) |
+| 11 | LOW | Potential New Skill | Investigate `ship-local` — appears in docs name-conflict table; no description/version available | ✋ ON HOLD (recurring from 2026-11-25; insufficient docs context) |
+
+---
+
+## [2026-12-21 10:03 AM PKT] Claude Code v2.1.353
+
+No drift detected: frontmatter fields 20/20 match official docs; no bundled skills added or removed in v2.1.341–v2.1.353 (`/eval-builder` already tracked). Eleven recurring ON HOLD items continue; no removals or description edits executed in this autonomous run.
+
+| # | Priority | Type | Action | Status |
+|---|----------|------|--------|--------|
+| 1 | HIGH | Removed Skill | Remove `review` (row 15) — alias of `/code-review` since v2.1.223; row description stale. Count would go 31→30 after removal | ✋ ON HOLD (recurring from 2026-07-30; autonomous run cannot remove without human review) |
+| 2 | MED | Potential Removed Skill | `security-review` (row 16) — built-in command invocable via Skill tool, not marked Skill in commands reference | ✋ ON HOLD (recurring from 2026-07-30; awaiting human review) |
+| 3 | MED | Potential Removed Skill | `skill-doctor` (row 18) — not marked Skill in commands reference; docs say requires v2.1.252+ while report says introduced v2.1.261 (version conflict to verify) | ✋ ON HOLD (recurring from 2026-09-15; awaiting human review) |
+| 4 | MED | Potential Removed Skill | `plugin-authoring` (row 25) — skill from a built-in plugin (v2.1.287+), not marked Skill in commands reference | ✋ ON HOLD (recurring from 2026-10-17; awaiting human review) |
+| 5 | MED | Potential Removed Skill | `artifact-design` (row 24) — absent from both docs pages; still available in live sessions and called bundled in changelog v2.1.281 | ✋ ON HOLD (recurring from 2026-11-14; awaiting human review) |
+| 6 | MED | Description Update | Update `loop` row: "up to 3 days" → "up to 30 days" (since v2.1.329) | ✋ ON HOLD (recurring from 2026-11-23; autonomous run defers description edits to human review) |
+| 7 | MED | Description Update | Update `design-sync` row (12): standalone Claude Design has closed (v2.1.349); docs say publish as a Design System artifact | ✋ ON HOLD (recurring from 2026-12-18; autonomous run defers description edits to human review) |
+| 8 | LOW | Potential New Skill | Investigate `computer-use` as possible bundled skill (reserved skill name on Macs since v2.1.332) | ✋ ON HOLD (recurring from 2026-11-30; needs human review) |
+| 9 | LOW | Description Update | Add alias note to `code-review` row: `/review` is an alias since v2.1.223 | ✋ ON HOLD (recurring from 2026-11-23; autonomous run defers description edits to human review) |
+| 10 | LOW | Description Update | Add alias note to `doctor` row: `/checkup` is an alias since v2.1.205 | ✋ ON HOLD (recurring from 2026-11-23; autonomous run defers description edits to human review) |
+| 11 | LOW | Potential New Skill | Investigate `ship-local` — appears in docs name-conflict table; no description/version available | ✋ ON HOLD (recurring from 2026-11-25; insufficient docs context) |
