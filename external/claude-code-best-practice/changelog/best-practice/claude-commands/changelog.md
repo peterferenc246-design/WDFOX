@@ -2077,3 +2077,91 @@ No priority action items — report is fully in sync with official documentation
 | 2 | LOW | Changed Argument | `/help` — v2.1.326 changelog adds `/help <command>`; official docs table not yet updated | ✋ ON HOLD (recurring since 2026-11-18 — official docs still do not reflect this change) |
 | 3 | LOW | Changed Description | `/remote-control` — v2.1.347 changelog adds `/remote-control <message>` and `off`; docs row not updated | ✋ ON HOLD (recurring from 2026-12-15 — official docs still do not reflect this change) |
 | 4 | LOW | Changed Description | `/autocompact` — per-model saving feature (v2.1.288) not in official docs table | ✋ ON HOLD (recurring since 2026-10-03 — official docs still not updated) |
+
+---
+
+## [2026-12-22 11:04 AM PKT] Claude Code v2.1.355
+
+| # | Priority | Type | Action | Status |
+|---|----------|------|--------|--------|
+| 1 | HIGH | New Command | Add `/big-bets [area or idea]` to official table (Remote tag, requires v2.1.354+) | ✅ COMPLETE (added as #73; count 101 → 102; later rows renumbered) |
+| 2 | MED | Changed Description | Update `/desktop` — drop "Requires a Claude subscription" (now available to API-key/Console sign-ins) | ✅ COMPLETE (description updated at #74) |
+| 3 | LOW | Changed Argument | `/review` — official docs omit `--stack`, but v2.1.352 changelog added `/code-review --stack` | ❌ INVALID (docs lag changelog; `--stack` intentionally kept in signature) |
+| 4 | LOW | Changed Argument | `/help` — v2.1.326 changelog adds `/help <command>`; official docs table not yet updated | ✋ ON HOLD (recurring since 2026-11-18 — official docs still do not reflect this change) |
+| 5 | LOW | Changed Description | `/remote-control` — v2.1.347 changelog adds `/remote-control <message>` and `off`; docs row not updated | ✋ ON HOLD (recurring from 2026-12-15 — official docs still do not reflect this change) |
+| 6 | LOW | Changed Description | `/autocompact` — per-model saving feature (v2.1.288) not in official docs table | ✋ ON HOLD (recurring since 2026-10-03 — official docs still not updated) |
+
+---
+
+## [2026-12-23 11:03 AM PKT] Claude Code v2.1.357
+
+| # | Priority | Type | Action | Status |
+|---|----------|------|--------|--------|
+| 1 | LOW | Changed Description | Refresh `shell`, `disallowed-tools`, `paths` frontmatter descriptions to match current official docs wording | ✅ COMPLETE (3 descriptions updated; counts unchanged at 20 fields / 102 commands) |
+| 2 | LOW | Changed Argument | `/review` — official docs omit `--stack`, but v2.1.352 changelog added `/code-review --stack` | ❌ INVALID (docs lag changelog; `--stack` intentionally kept in signature) |
+| 3 | LOW | Changed Argument | `/help` — v2.1.326 changelog adds `/help <command>`; official docs table not yet updated | ✋ ON HOLD (recurring since 2026-11-18 — official docs still do not reflect this change) |
+| 4 | LOW | Changed Description | `/remote-control` — v2.1.347 changelog adds `/remote-control <message>` and `off`; docs row not updated | ✋ ON HOLD (recurring from 2026-12-15 — official docs still do not reflect this change) |
+| 5 | LOW | Changed Description | `/autocompact` — per-model saving feature (v2.1.288) not in official docs table | ✋ ON HOLD (recurring since 2026-10-03 — official docs still not updated) |
+
+---
+
+## [2026-12-24 11:03 AM PKT] Claude Code v2.1.358
+
+| # | Priority | Type | Action | Status |
+|---|----------|------|--------|--------|
+| 1 | LOW | Changed Description | Refresh `/team-onboarding` ("can also return" a share link) and `/rewind` ("Aliases:") wording to match official docs | ✅ COMPLETE (2 descriptions updated; counts unchanged at 20 fields / 102 commands) |
+| 2 | LOW | Changed Argument | `/review` — official docs omit `--stack`, but v2.1.352 changelog added `/code-review --stack` | ❌ INVALID (docs lag changelog; `--stack` intentionally kept in signature) |
+| 3 | LOW | Changed Argument | `/help` — v2.1.326 changelog adds `/help <command>`; official docs table not yet updated | ✋ ON HOLD (recurring since 2026-11-18 — official docs still do not reflect this change) |
+| 4 | LOW | Changed Description | `/remote-control` — v2.1.347 changelog adds `/remote-control <message>` and `off`; docs row not updated | ✋ ON HOLD (recurring from 2026-12-15 — official docs still do not reflect this change) |
+| 5 | LOW | Changed Description | `/autocompact` — per-model saving feature (v2.1.288) not in official docs table | ✋ ON HOLD (recurring since 2026-10-03 — official docs still not updated) |
+
+---
+
+## [2026-12-25 11:04 AM PKT] Claude Code v2.1.358
+
+| # | Priority | Type | Action | Status |
+|---|----------|------|--------|--------|
+| 1 | LOW | Changed Argument | `/review` — official docs omit `--stack`, but v2.1.352 changelog added `/code-review --stack` | ❌ INVALID (docs lag changelog; `--stack` intentionally kept in signature) |
+| 2 | LOW | Changed Argument | `/help` — v2.1.326 changelog adds `/help <command>`; official docs table not yet updated | ✋ ON HOLD (recurring since 2026-11-18 — official docs still do not reflect this change) |
+| 3 | LOW | Changed Description | `/remote-control` — v2.1.347 changelog adds `/remote-control <message>` and `off`; docs row not updated | ✋ ON HOLD (recurring from 2026-12-15 — official docs still do not reflect this change) |
+| 4 | LOW | Changed Description | `/autocompact` — per-model saving feature (v2.1.288) not in official docs table | ✋ ON HOLD (recurring since 2026-10-03 — official docs still not updated) |
+
+_No frontmatter or command drift (20 frontmatter fields, 102 built-in commands still in sync). Version badge unchanged at v2.1.358; date bumped Dec 24 → Dec 25, 2026._
+
+---
+
+## [2026-12-26 11:03 AM PKT] Claude Code v2.1.358
+
+| # | Priority | Type | Action | Status |
+|---|----------|------|--------|--------|
+| 1 | LOW | Changed Argument | `/review` — official docs omit `--stack`, but v2.1.352 changelog added `/code-review --stack` | ❌ INVALID (docs lag changelog; `--stack` intentionally kept in signature) |
+| 2 | LOW | Changed Argument | `/help` — v2.1.326 changelog adds `/help <command>`; official docs table not yet updated | ✋ ON HOLD (recurring since 2026-11-18 — official docs still do not reflect this change) |
+| 3 | LOW | Changed Description | `/remote-control` — v2.1.347 changelog adds `/remote-control <message>` and `off`; docs row not updated | ✋ ON HOLD (recurring from 2026-12-15 — official docs still do not reflect this change) |
+| 4 | LOW | Changed Description | `/autocompact` — per-model saving feature (v2.1.288) not in official docs table | ✋ ON HOLD (recurring since 2026-10-03 — official docs still not updated) |
+
+_No frontmatter or command drift (20 frontmatter fields, 102 built-in commands still in sync). Version badge unchanged at v2.1.358; date bumped Dec 25 → Dec 26, 2026._
+
+---
+
+## [2026-12-27 11:03 AM PKT] Claude Code v2.1.358
+
+| # | Priority | Type | Action | Status |
+|---|----------|------|--------|--------|
+| 1 | LOW | Changed Argument | `/review` — official docs omit `--stack`, but v2.1.352 changelog added `/code-review --stack` | ❌ INVALID (docs lag changelog; `--stack` intentionally kept in signature) |
+| 2 | LOW | Changed Argument | `/help` — v2.1.326 changelog adds `/help <command>`; official docs table not yet updated | ✋ ON HOLD (recurring since 2026-11-18 — official docs still do not reflect this change) |
+| 3 | LOW | Changed Description | `/remote-control` — v2.1.347 changelog adds `/remote-control <message>` and `off`; docs row not updated | ✋ ON HOLD (recurring from 2026-12-15 — official docs still do not reflect this change) |
+| 4 | LOW | Changed Description | `/autocompact` — per-model saving feature (v2.1.288) not in official docs table | ✋ ON HOLD (recurring since 2026-10-03 — official docs still not updated) |
+
+_No frontmatter or command drift (20 frontmatter fields, 102 built-in commands still in sync). Version badge unchanged at v2.1.358; date bumped Dec 26 → Dec 27, 2026._
+
+---
+
+## [2026-12-28 11:03 AM PKT] Claude Code v2.1.358
+
+| # | Priority | Type | Action | Status |
+|---|----------|------|--------|--------|
+| 1 | LOW | Changed Description | Trim `/fast` description to match condensed official docs wording | ✅ COMPLETE (description updated at #60; counts unchanged at 20 fields / 102 commands) |
+| 2 | LOW | Changed Argument | `/review` — official docs omit `--stack`, but v2.1.352 changelog added `/code-review --stack` | ❌ INVALID (docs lag changelog; `--stack` intentionally kept in signature) |
+| 3 | LOW | Changed Argument | `/help` — v2.1.326 changelog adds `/help <command>`; official docs table not yet updated | ✋ ON HOLD (recurring since 2026-11-18 — official docs still do not reflect this change) |
+| 4 | LOW | Changed Description | `/remote-control` — v2.1.347 changelog adds `/remote-control <message>` and `off`; docs row not updated | ✋ ON HOLD (recurring from 2026-12-15 — official docs still do not reflect this change) |
+| 5 | LOW | Changed Description | `/autocompact` — per-model saving feature (v2.1.288) not in official docs table | ✋ ON HOLD (recurring since 2026-10-03 — official docs still not updated) |
