@@ -405,3 +405,7 @@ Bez výslovného zadania nemeň:
 Pred odovzdaním skontroluj, či zmena nepoškodila
 navigáciu, odkazy, dokumenty, mobilné zobrazenie
 alebo existujúce jazykové verzie.
+
+## Odovzdanie práce medzi asistentmi
+
+Dodrž [spoločné pravidlá AI](docs/ai-parity.md). Over vlastné oprávnenia, cieľový priestor a revíziu. Zachovaj oddelenie klientov a eviduj výsledok bez súkromného obsahu.
