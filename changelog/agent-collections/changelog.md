@@ -1442,3 +1442,75 @@ Tracks updates to the AGENT COLLECTIONS table in `README.md`.
 | 3 | LOW      | Count | agency-agents agents: README claims 230+, table 283; tree API blocked  | ON HOLD (git tree API 403; count unverified, confidence 0.3) |
 | 4 | MED      | Count | VoltAgent agents: README says 161+, tally ~176, table 170              | ON HOLD (git tree API 403; count unverified, confidence 0.4, RECURRING) |
 | 5 | LOW      | Sort  | Verify sort order (stars descending)                                   | COMPLETE (177k > 27k — order preserved) |
+
+---
+
+## [2026-12-22 08:32 AM PKT] Agent Collections Update
+
+| # | Priority | Type  | Action                                                                 | Status                                  |
+|---|----------|-------|------------------------------------------------------------------------|-----------------------------------------|
+| 1 | LOW      | Star  | msitarzewski/agency-agents ★ unchanged (177k = 177,210)                | INVALID (no change required)            |
+| 2 | LOW      | Star  | VoltAgent/awesome-claude-code-subagents ★ unchanged (27k = 27,454)     | INVALID (no change required)            |
+| 3 | MED      | Count | Update msitarzewski/agency-agents agents from 283 to 284               | COMPLETE (git tree tally 284, matches README roster claim; confidence 0.85) |
+| 4 | MED      | Count | Update VoltAgent/awesome-claude-code-subagents agents from 170 to 172  | COMPLETE (git tree: 182 files under categories/ minus 10 category READMEs; README badge stale at 161) |
+| 5 | LOW      | Sort  | Verify sort order (stars descending)                                   | COMPLETE (177k > 27k — order preserved) |
+
+---
+
+## [2026-12-24 08:31 AM PKT] Agent Collections Update
+
+| # | Priority | Type  | Action                                                                 | Status                                  |
+|---|----------|-------|------------------------------------------------------------------------|-----------------------------------------|
+| 1 | MED      | Star  | Update msitarzewski/agency-agents ★ from 177k to 178k                  | COMPLETE (github.com page shows ~177.6k; API 403, exact count unavailable) |
+| 2 | LOW      | Star  | VoltAgent/awesome-claude-code-subagents ★ unchanged (27k; page shows ~27.5k) | INVALID (no change required; exact count unavailable, kept at 27k) |
+| 3 | LOW      | Count | agency-agents agents: README claims 284, table 284                     | INVALID (no change required; git tree API 403, README claim only, confidence 0.5) |
+| 4 | LOW      | Count | VoltAgent agents: README lists 176 (172 in-repo + 4 external), table 172 | INVALID (no change required; confidence 0.7) |
+| 5 | LOW      | Sort  | Verify sort order (stars descending)                                   | COMPLETE (178k > 27k — order preserved) |
+
+---
+
+## [2026-12-25 08:31 AM PKT] Agent Collections Update
+
+| # | Priority | Type  | Action                                                                 | Status                                  |
+|---|----------|-------|------------------------------------------------------------------------|-----------------------------------------|
+| 1 | LOW      | Star  | msitarzewski/agency-agents ★ unchanged (178k = 177,898)                | INVALID (no change required)            |
+| 2 | MED      | Star  | Update VoltAgent/awesome-claude-code-subagents ★ from 27k to 28k      | COMPLETE (27,503 rounds to 28k; fetched via WebFetch since gh api was blocked) |
+| 3 | LOW      | Count | agency-agents agents: git tree tally ≤284 (est. 270-284), table 284    | INVALID (no change required; confidence 0.6, upper bound only) |
+| 4 | LOW      | Count | VoltAgent agents: git tree 172 files under categories/, table 172      | INVALID (no change required; confidence 0.8) |
+| 5 | LOW      | Sort  | Verify sort order (stars descending)                                   | COMPLETE (178k > 28k — order preserved) |
+
+---
+
+## [2026-12-26 08:31 AM PKT] Agent Collections Update
+
+| # | Priority | Type  | Action                                                                 | Status                                  |
+|---|----------|-------|------------------------------------------------------------------------|-----------------------------------------|
+| 1 | LOW      | Star  | msitarzewski/agency-agents ★ unchanged (178k; page shows 178.1k)       | INVALID (no change required; GitHub API 403, used HTML page) |
+| 2 | LOW      | Star  | VoltAgent/awesome-claude-code-subagents ★ unchanged (28k; page shows 27.5k) | INVALID (no change required; exact count unavailable) |
+| 3 | LOW      | Count | agency-agents agents: README claims 284, table 284                     | INVALID (no change required; README claim only, confidence 0.5) |
+| 4 | LOW      | Count | VoltAgent agents: README lists 176 (172 + 4 external), table 172       | INVALID (no change required; README badge says 161, stale; confidence 0.6) |
+| 5 | LOW      | Sort  | Verify sort order (stars descending)                                   | COMPLETE (178k > 28k — order preserved) |
+
+---
+
+## [2026-12-27 08:31 AM PKT] Agent Collections Update
+
+| # | Priority | Type  | Action                                                                 | Status                                  |
+|---|----------|-------|------------------------------------------------------------------------|-----------------------------------------|
+| 1 | LOW      | Star  | msitarzewski/agency-agents ★ unchanged (178k; page shows ~178.3k)      | INVALID (no change required; GitHub API 403, used HTML page) |
+| 2 | LOW      | Star  | VoltAgent/awesome-claude-code-subagents ★ unchanged (28k; page shows ~27.5k) | INVALID (no change required; exact count unavailable) |
+| 3 | LOW      | Count | agency-agents agents: could not be verified, table 284                 | ON HOLD (git tree API blocked; confidence 0) |
+| 4 | LOW      | Count | VoltAgent agents: README header 161+, summarizer 176, table 172        | ON HOLD (unverified, conflicting sources; confidence 0.3) |
+| 5 | LOW      | Sort  | Verify sort order (stars descending)                                   | COMPLETE (178k > 28k — order preserved) |
+
+---
+
+## [2026-12-28 08:31 AM PKT] Agent Collections Update
+
+| # | Priority | Type  | Action                                                                 | Status                                  |
+|---|----------|-------|------------------------------------------------------------------------|-----------------------------------------|
+| 1 | LOW      | Star  | msitarzewski/agency-agents ★ unchanged (178k; page shows ~178.4k)      | INVALID (no change required; GitHub API 403, used HTML page) |
+| 2 | LOW      | Star  | VoltAgent/awesome-claude-code-subagents ★ unchanged (28k; page shows ~27.6k) | INVALID (no change required; exact count unavailable) |
+| 3 | LOW      | Count | agency-agents agents: README claims 284, table 284                     | INVALID (no change required; README claim only, confidence 0.4) |
+| 4 | LOW      | Count | VoltAgent agents: README headline 161+, table 172                      | ON HOLD (unverified, git tree API blocked; confidence 0.35) |
+| 5 | LOW      | Sort  | Verify sort order (stars descending)                                   | COMPLETE (178k > 28k — order preserved) |

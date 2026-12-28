@@ -1275,3 +1275,118 @@
 | 7 | LOW | No Change | Sort order preserved — mattpocock (354k) > anthropics (210k) > Egonex-AI (67k, manual) > K-Dense-AI (61k) > wshobson (44k) > VoltAgent (38k) > manual rows (27k, 27k, 15k); no star crossings | COMPLETE (verified) |
 | 8 | LOW | No Change | Manual entries untouched — impeccable, addyosmani/agent-skills, alirezarezvani/claude-skills, Egonex-AI/Understand-Anything | COMPLETE (verified, manual entries preserved) |
 | 9 | LOW | Method | GitHub API and gh returned 403 for all 5 repos; stars from github.com HTML (rounded only), skill counts from README text/folder listings rather than recursive SKILL.md counts; 30-day changes not determinable | RECURRING (first logged 2026-12-18) |
+
+---
+
+## [2026-12-22 08:03 AM PKT] Skill Collections Update
+
+| # | Priority | Type | Action | Status |
+|---|----------|------|--------|--------|
+| 1 | HIGH | Star | Update mattpocock/skills ★ from 354k to 355k (354,746 exact via api.github.com through WebFetch — +1k, seventieth consecutive amplification event) | RECURRING (surges logged 2026-05-01 through 2026-12-21) |
+| 2 | MEDIUM | Star | Update anthropics/skills ★ from 210k to 211k (210,610 exact via API — +1k) | RECURRING (routine star bumps logged through 2026-12-19) |
+| 3 | MEDIUM | Count | Update VoltAgent/awesome-agent-skills curated count from 1,497+ to 1,800+ (README badge Skills-1800+-blue, changed in commit "Update Agent Skills Directory cover, heading and 1800+ skills badge" on 2026-12-21; curated list, not files, not enumerated; caveat: repo page title/About still says "1000+", so the badge may be a rounded marketing figure — confidence 0.8) | NEW |
+| 4 | LOW | No Change | mattpocock/skills active skills steady at 30 (engineering 20 + productivity 7 + misc 3, per 2026-12-19 precedent; 39 SKILL.md total via complete recursive tree, in-progress 9 excluded; deprecated/ holds only a README, 0 skills) | COMPLETE (verified, no drift) |
+| 5 | LOW | No Change | anthropics/skills skill count steady at 19 (19 subdirs under skills/ via contents API, including newly listed academy-guide and discernment-nudge; per-dir SKILL.md presence not confirmed) | COMPLETE (verified, no drift) |
+| 6 | LOW | No Change | K-Dense-AI/scientific-agent-skills steady — ★ 61k (61,270 exact) and skills 177 (README text, v2.72.0; recursive count not possible, confidence 0.65) | COMPLETE (verified, no drift) |
+| 7 | LOW | No Change | wshobson/agents steady — ★ 44k (44,014 exact) and skills 186 (README claim, not file-counted, confidence 0.6) | COMPLETE (verified, no drift) |
+| 8 | LOW | No Change | Sort order preserved — mattpocock (355k) > anthropics (211k) > Egonex-AI (67k, manual) > K-Dense-AI (61k) > wshobson (44k) > VoltAgent (38k) > manual rows (27k, 27k, 15k); no star crossings | COMPLETE (verified) |
+| 9 | LOW | No Change | Manual entries untouched — impeccable, addyosmani/agent-skills, alirezarezvani/claude-skills, Egonex-AI/Understand-Anything | COMPLETE (verified, manual entries preserved) |
+| 10 | LOW | Method | gh and git trees API blocked; stars this run came from api.github.com/repos via WebFetch (exact values), skill counts from README text/folder listings (recursive trees truncated for 3 repos) rather than full SKILL.md counts | RECURRING (first logged 2026-12-18) |
+
+---
+
+## [2026-12-23 08:02 AM PKT] Skill Collections Update
+
+| # | Priority | Type | Action | Status |
+|---|----------|------|--------|--------|
+| 1 | HIGH | Star | Update mattpocock/skills ★ from 355k to 356k (355,526 exact via api.github.com through WebFetch — +1k, seventy-first consecutive amplification event) | RECURRING (surges logged 2026-05-01 through 2026-12-22) |
+| 2 | MEDIUM | Count | Update wshobson/agents skills from 186 to 185 (README claim; recursive tree truncated, not file-counted; confidence 0.6) | NEW |
+| 3 | LOW | No Change | anthropics/skills steady — ★ 211k (210,976 exact) and skills 19 (19 subdirs under skills/; per-dir SKILL.md presence not fully verified) | COMPLETE (verified, no drift) |
+| 4 | LOW | No Change | mattpocock/skills active skills steady at 30 (engineering 20 + productivity 7 + misc 3; 39 SKILL.md total via complete recursive tree, in-progress 9 excluded; deprecated holds 0 skills) | COMPLETE (verified, no drift) |
+| 5 | LOW | No Change | K-Dense-AI/scientific-agent-skills steady — ★ 61k (61,406 exact) and skills 177 (README claim, v2.72.0) | COMPLETE (verified, no drift) |
+| 6 | LOW | No Change | wshobson/agents ★ steady at 44k (44,046 exact) | COMPLETE (verified, no drift) |
+| 7 | LOW | No Change | VoltAgent/awesome-agent-skills steady — ★ 38k (38,495 exact) and curated count 1,800+ (README badge; curated list, not files) | COMPLETE (verified, no drift) |
+| 8 | LOW | No Change | Sort order preserved — mattpocock (356k) > anthropics (211k) > Egonex-AI (67k, manual) > K-Dense-AI (61k) > wshobson (44k) > VoltAgent (38k) > manual rows (27k, 27k, 15k); no star crossings | COMPLETE (verified) |
+| 9 | LOW | No Change | Manual entries untouched — impeccable, addyosmani/agent-skills, alirezarezvani/claude-skills, Egonex-AI/Understand-Anything | COMPLETE (verified, manual entries preserved) |
+| 10 | LOW | Method | gh API blocked (403); stars from api.github.com/repos via WebFetch (exact values), skill counts from README text/folder listings (recursive trees truncated for 3 repos); commit/release data not retrievable (403) | RECURRING (first logged 2026-12-18) |
+
+---
+
+## [2026-12-24 08:03 AM PKT] Skill Collections Update
+
+| # | Priority | Type | Action | Status |
+|---|----------|------|--------|--------|
+| 1 | LOW | No Change | mattpocock/skills steady — ★ 356k (356.3k via GitHub HTML) and active skills 30 (engineering 20 + productivity 7 + misc 3; README lists 27, misc folder omitted from README; in-progress 9 and deprecated excluded; folder listings, SKILL.md not verified) | COMPLETE (verified, no drift) |
+| 2 | LOW | No Change | anthropics/skills steady — ★ 211k (211.3k via GitHub HTML) and skills 19 (19 subfolders under skills/; per-dir SKILL.md not verified) | COMPLETE (verified, no drift) |
+| 3 | LOW | No Change | K-Dense-AI/scientific-agent-skills skills steady at 177 (README claim). ★ displayed as 61.5k (rounding boundary, exact unavailable); kept at 61k rather than guess 62k | ON HOLD (exact star count needed to round; API 403) |
+| 4 | LOW | No Change | wshobson/agents steady — ★ 44k (44.1k via GitHub HTML) and skills 185 (README claim 186 per agent; table value 185 left unchanged, not file-counted, confidence 0.6) | ON HOLD (README claim 186 vs table 185 unresolved; 2026-12-23 entry set 185; no file-count available) |
+| 5 | LOW | No Change | VoltAgent/awesome-agent-skills curated count steady at 1,800+ (README badge; curated list, not files; About blurb still says 1000+). ★ displayed as 38.5k (rounding boundary, exact unavailable); kept at 38k rather than guess 39k | ON HOLD (exact star count needed to round; API 403) |
+| 6 | LOW | No Change | Sort order preserved — mattpocock (356k) > anthropics (211k) > Egonex-AI (67k, manual) > K-Dense-AI (61k) > wshobson (44k) > VoltAgent (38k) > manual rows (27k, 27k, 15k); no star crossings | COMPLETE (verified) |
+| 7 | LOW | No Change | Manual entries untouched — impeccable, addyosmani/agent-skills, alirezarezvani/claude-skills, Egonex-AI/Understand-Anything | COMPLETE (verified, manual entries preserved) |
+| 8 | LOW | Method | GitHub API and gh returned 403 for all 5 repos; stars from github.com HTML (1 decimal only), skill counts from README text/folder listings rather than recursive SKILL.md counts; 30-day changes not determinable | RECURRING (first logged 2026-12-18) |
+
+---
+
+## [2026-12-25 08:03 AM PKT] Skill Collections Update
+
+| # | Priority | Type | Action | Status |
+|---|----------|------|--------|--------|
+| 1 | HIGH | Star | Update mattpocock/skills ★ from 356k to 357k (356,984 exact via api.github.com through WebFetch — +1k, seventy-second consecutive amplification event) | RECURRING (surges logged 2026-05-01 through 2026-12-23) |
+| 2 | MEDIUM | Star | Update anthropics/skills ★ from 211k to 212k (211,948 exact via API — +1k) | RECURRING (routine star bumps logged through 2026-12-22) |
+| 3 | MEDIUM | Star | Update K-Dense-AI/scientific-agent-skills ★ from 61k to 62k (61,657 exact via API; resolves the 2026-12-24 rounding-boundary hold) | RESOLVED (ON HOLD item from 2026-12-24) |
+| 4 | MEDIUM | Star | Update VoltAgent/awesome-agent-skills ★ from 38k to 39k (38,549 exact via API; resolves the 2026-12-24 rounding-boundary hold) | RESOLVED (ON HOLD item from 2026-12-24) |
+| 5 | LOW | No Change | wshobson/agents ★ steady at 44k (44,098 exact). Skills left at 185: research chunked tree count gave ~186 but via LLM-summarised chunks (confidence 0.6), not reliable enough to change | ON HOLD (185 vs 186 unresolved; no exact file count available) |
+| 6 | LOW | No Change | mattpocock/skills active skills steady at 30 (engineering 20 + productivity 7 + misc 3; in-progress and deprecated excluded; README lists 27, omitting misc; folder names counted, SKILL.md not verified) | COMPLETE (verified, no drift) |
+| 7 | LOW | No Change | anthropics/skills skills steady at 19 (19 subdirs under skills/ via contents API; per-dir SKILL.md not verified) | COMPLETE (verified, no drift) |
+| 8 | LOW | No Change | K-Dense-AI skills steady at 177 (README claim, v2.72.0); VoltAgent curated count steady at 1,800+ (README badge; curated list; About text still says 1000+) | COMPLETE (verified, no drift) |
+| 9 | LOW | No Change | Sort order preserved — mattpocock (357k) > anthropics (212k) > Egonex-AI (67k, manual) > K-Dense-AI (62k) > wshobson (44k) > VoltAgent (39k) > manual rows (27k, 27k, 15k); no star crossings | COMPLETE (verified) |
+| 10 | LOW | No Change | Manual entries untouched — impeccable, addyosmani/agent-skills, alirezarezvani/claude-skills, Egonex-AI/Understand-Anything | COMPLETE (verified, manual entries preserved) |
+| 11 | LOW | Method | gh/curl 403; exact stars from api.github.com/repos via WebFetch, skill counts from README text/folder listings rather than full SKILL.md counts; stars rounded to nearest k | RECURRING (first logged 2026-12-18) |
+
+---
+
+## [2026-12-26 08:03 AM PKT] Skill Collections Update
+
+| # | Priority | Type | Action | Status |
+|---|----------|------|--------|--------|
+| 1 | HIGH | Star | Update mattpocock/skills ★ from 357k to 358k (~357.6k via github.com HTML, rounds to 358k; exact unavailable — seventy-third consecutive amplification event) | RECURRING (surges logged 2026-05-01 through 2026-12-25) |
+| 2 | LOW | No Change | anthropics/skills steady — ★ 212k (~212.3k via HTML) and skills 19 (skills/ tree listing; listing possibly truncated, confidence 0.6) | COMPLETE (verified, no drift) |
+| 3 | LOW | No Change | K-Dense-AI/scientific-agent-skills steady — ★ 62k (~61.7k via HTML) and skills 177 (README claim, v2.72.0) | COMPLETE (verified, no drift) |
+| 4 | LOW | No Change | VoltAgent/awesome-agent-skills steady — ★ 39k (~38.6k via HTML) and curated count 1,800+ (README badge; curated list; About text still says 1000+) | COMPLETE (verified, no drift) |
+| 5 | LOW | No Change | wshobson/agents ★ steady at 44k (~44.1k via HTML). Skills left at 185: README claims 186 but it is not file-counted | ON HOLD (185 vs 186 unresolved; no exact file count available) |
+| 6 | LOW | No Change | mattpocock/skills active skills left at 30 (engineering 20 + productivity 7 + misc 3 per prior precedent). Research agent saw 27 from the README list, which omits the misc folder (confidence 0.4) | COMPLETE (no drift; 27 vs 30 discrepancy explained by README omission) |
+| 7 | LOW | No Change | Sort order preserved — mattpocock (358k) > anthropics (212k) > Egonex-AI (67k, manual) > K-Dense-AI (62k) > wshobson (44k) > VoltAgent (39k) > manual rows (27k, 27k, 15k); no star crossings | COMPLETE (verified) |
+| 8 | LOW | No Change | Manual entries untouched — impeccable, addyosmani/agent-skills, alirezarezvani/claude-skills, Egonex-AI/Understand-Anything | COMPLETE (verified, manual entries preserved) |
+| 9 | LOW | Method | api.github.com 403 for all 5 repos and gh refused; stars from github.com HTML (1 decimal, rounded to nearest k), skill counts from README text/folder listings rather than full SKILL.md counts | RECURRING (first logged 2026-12-18) |
+
+---
+
+## [2026-12-27 08:03 AM PKT] Skill Collections Update
+
+| # | Priority | Type | Action | Status |
+|---|----------|------|--------|--------|
+| 1 | MEDIUM | Star | Update anthropics/skills ★ from 212k to 213k (~212.6k via github.com HTML, rounds to 213k; exact unavailable — +1k) | RECURRING (routine star bumps logged through 2026-12-25) |
+| 2 | LOW | No Change | mattpocock/skills steady — ★ 358k (358.1k via HTML) and active skills 30 (engineering 20 + productivity 7 + misc 3; in-progress 9 excluded per precedent, 39 if counted; deprecated holds 0; folder listings, SKILL.md not verified) | COMPLETE (verified, no drift) |
+| 3 | LOW | No Change | K-Dense-AI/scientific-agent-skills steady — ★ 62k (~61.8k via HTML) and skills 177 (README claim; SKILL.md vs .md layout unconfirmed, scientific-skills/ listing 404) | COMPLETE (verified, no drift) |
+| 4 | LOW | No Change | VoltAgent/awesome-agent-skills steady — ★ 39k (~38.6k via HTML) and curated count 1,800+ (README badge; curated list, not files; About text still says 1000+) | COMPLETE (verified, no drift) |
+| 5 | LOW | No Change | wshobson/agents ★ steady at 44k (~44.1k via HTML). Skills left at 185: README claims 186 but it is not file-counted (confidence 0.5) | ON HOLD (185 vs 186 unresolved; no exact file count available) |
+| 6 | LOW | No Change | anthropics/skills skills steady at 19 (subdirs under skills/; listing possibly truncated, per-dir SKILL.md not verified; confidence 0.6) | COMPLETE (verified, no drift) |
+| 7 | LOW | No Change | Sort order preserved — mattpocock (358k) > anthropics (213k) > Egonex-AI (67k, manual) > K-Dense-AI (62k) > wshobson (44k) > VoltAgent (39k) > manual rows (27k, 27k, 15k); no star crossings | COMPLETE (verified) |
+| 8 | LOW | No Change | Manual entries untouched — impeccable, addyosmani/agent-skills, alirezarezvani/claude-skills, Egonex-AI/Understand-Anything | COMPLETE (verified, manual entries preserved) |
+| 9 | LOW | Method | api.github.com 403 for all 5 repos and gh unavailable; stars from github.com HTML via WebFetch (1 decimal, rounded to nearest k), skill counts from README text/folder listings rather than SKILL.md tree counts; 30-day changes not determinable | RECURRING (first logged 2026-12-18) |
+
+---
+
+## [2026-12-28 08:02 AM PKT] Skill Collections Update
+
+| # | Priority | Type | Action | Status |
+|---|----------|------|--------|--------|
+| 1 | HIGH | Star | Update mattpocock/skills ★ from 358k to 359k (~358.7k via github.com HTML, rounds to 359k; exact unavailable, agent confidence 0.5 — seventy-fourth consecutive amplification event) | RECURRING (surges logged 2026-05-01 through 2026-12-26) |
+| 2 | LOW | No Change | anthropics/skills steady — ★ 213k (~212.9k via HTML) and skills 19 (skills/ folder listing; possibly truncated, per-dir SKILL.md not verified; confidence 0.6) | COMPLETE (verified, no drift) |
+| 3 | LOW | No Change | K-Dense-AI/scientific-agent-skills steady — ★ 62k (~61.9k via HTML) and skills 177 (README claim; SKILL.md format confirmed by README links) | COMPLETE (verified, no drift) |
+| 4 | LOW | No Change | VoltAgent/awesome-agent-skills steady — ★ 39k (~38.6k via HTML) and curated count 1,800+ (README badge; curated list, not files). Prompt's '1,424+' example is stale vs the current badge, so the existing table value was kept | COMPLETE (verified, no drift) |
+| 5 | LOW | No Change | wshobson/agents ★ steady at 44k (~44.2k via HTML). Skills left at 185: README claims 186 but it is not file-counted (confidence 0.6) | ON HOLD (185 vs 186 unresolved; no exact file count available) |
+| 6 | LOW | No Change | mattpocock/skills active skills left at 30 (engineering 20 + productivity 7 + misc 3 per prior precedent). Research agent counted 27 from the README list, which omits the misc folder; in-progress 9 excluded, deprecated shows 0 | COMPLETE (no drift; 27 vs 30 explained by README omission) |
+| 7 | LOW | No Change | Sort order preserved — mattpocock (359k) > anthropics (213k) > Egonex-AI (67k, manual) > K-Dense-AI (62k) > wshobson (44k) > VoltAgent (39k) > manual rows (27k, 27k, 15k); no star crossings | COMPLETE (verified) |
+| 8 | LOW | No Change | Manual entries untouched — impeccable, addyosmani/agent-skills, alirezarezvani/claude-skills, Egonex-AI/Understand-Anything | COMPLETE (verified, manual entries preserved) |
+| 9 | LOW | Method | api.github.com and gh 403 for all 5 repos; stars from github.com HTML via WebFetch (1 decimal, rounded to nearest k), skill counts from README text/folder listings rather than SKILL.md tree counts; 30-day changes not determinable | RECURRING (first logged 2026-12-18) |
